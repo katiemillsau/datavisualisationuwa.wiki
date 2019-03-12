@@ -28,5 +28,5 @@ nodegoat is a web-based data management, network analysis & visualisation enviro
 
 _East India Company's Packet Swallow', 1788. From Adventures By Sea From Art of Old Time, by Basil Lubbock. [The Studio Ltd., London, 1925] Artist: Thomas Luny. (Photo by Print Collector/Getty Images)_
 
-1. Download the log for the East Indiaman, the 'Rose'
+1. Download the [log](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%201%20files/Log%20for%20the%20Rose%201787-1800.docx) for the East Indiaman, the 'Rose'
 2. 
