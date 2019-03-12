@@ -33,3 +33,6 @@ The 'Rose' was an East Indiaman that made 6 voyages between 1787-1800. We are go
 
 ### Training example 2: Visualising a researchers' external collaborators on a country level
 
+![Example of Pure network map](https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/network%20map%20pure.PNG)
+
+The network map visualisation in Pure profiles shows a researcher's co-authors plotted on a map. We are going to recreate Prof Barry Marshall's network map using the tools available. 
