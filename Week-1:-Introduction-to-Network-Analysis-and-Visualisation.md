@@ -26,7 +26,7 @@ nodegoat is a web-based data management, network analysis & visualisation enviro
 
 !['East India Company's Packet Swallow', 1788. From Adventures By Sea From Art of Old Time, by Basil Lubbock. [The Studio Ltd., London, 1925] Artist: Thomas Luny. (Photo by Print Collector/Getty Images)](https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/Swallow_1788.jpg) 
 
-_East India Company's Packet Swallow', 1788. From Adventures By Sea From Art of Old Time, by Basil Lubbock. [The Studio Ltd., London, 1925] Artist: Thomas Luny. (Photo by Print Collector/Getty Images)_
+The 'Rose' was an East Indiaman that made 6 voyages between 1787-1800. We are going to create a geographic visualisation of the Rose's voyages using data from the log book. 
 
-1. Download the [log](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%201%20files/Log%20for%20the%20Rose%201787-1800.docx) for the East Indiaman, the 'Rose'
+1. Download the [log](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%201%20files/Log%20for%20the%20Rose%201787-1800.docx) (copied from Special Collections) for the East Indiaman, the 'Rose'
 2. 
