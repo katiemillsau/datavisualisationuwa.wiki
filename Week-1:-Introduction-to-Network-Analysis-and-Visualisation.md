@@ -19,8 +19,13 @@ nodegoat is a web-based data management, network analysis & visualisation enviro
 <img src="https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/exclamationmark.png" width="18" height="18">     If you're planning to use nodegoat during the workshop, make sure you [Request an Account](https://nodegoat.net/requestaccount) at least 48 hours in advance.
 
 ### Gephi
+Gephi is an open-source network analysis and visualization software. Whilst largely used in the digital humanities, it is used a range of disciplines such as biology, genomics, etc.
+
+[Gephi Quick Start Tutorial](https://youtu.be/371n3Ye9vVo) (13 mins)
 
 # During the workshop
+
+We will work through the two training examples below in the workshop.
 
 ### Training example 1: Visualising voyages made by the East India Company ships
 
