@@ -30,3 +30,6 @@ The 'Rose' was an East Indiaman that made 6 voyages between 1787-1800. We are go
 
 1. Download the [log](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%201%20files/Log%20for%20the%20Rose%201787-1800.docx) (copied from Special Collections) for the East Indiaman, the 'Rose'
 2. 
+
+### Training example 2: Visualising a researchers' external collaborators on a country level
+
