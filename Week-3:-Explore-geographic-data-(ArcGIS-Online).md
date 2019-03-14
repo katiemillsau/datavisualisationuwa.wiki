@@ -13,3 +13,4 @@ Can you plot the Aboriginal Heritage Places near UWA? How about the shipwrecks?
 
 Landgate dataset [Aboriginal Heritage Places (DAA-001) dataset](https://catalogue.data.wa.gov.au/dataset/aboriginal-heritage-places)
 
+Now, let's create our own map using the log from Special Collections.
