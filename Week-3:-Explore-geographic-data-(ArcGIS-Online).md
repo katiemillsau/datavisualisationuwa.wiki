@@ -1,5 +1,8 @@
 # Before the workshop
 
+[A Basic Introduction to ArcGIS Online](https://youtu.be/1ks6bk5AC9Y) (1.5 mins)
+
+
 Sign up for a 
 
 # During the workshop
