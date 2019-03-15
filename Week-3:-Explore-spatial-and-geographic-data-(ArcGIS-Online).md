@@ -29,6 +29,7 @@ The Swan River, or Derbarl Yerrigan, is recognised as an Aboriginal heritage pla
 3. Select Add Layer from Web and use the WMS OGC Web Service, then copy in the WMS link.
 4. Select the Aboriginal Heritage Places (DAA-001) dataset.
 5. Now, open the Shipwrecks (WAM-002) dataset. There are around 20 shipwrecks in the Swan and Canning River. Can you find the farthest shipwreck inland?
+6. Go to the [WA Government Datasets Catalogue](https://catalogue.data.wa.gov.au/dataset) and try adding some other datasets as layers in ArcGIS Online. 
 
 
 
