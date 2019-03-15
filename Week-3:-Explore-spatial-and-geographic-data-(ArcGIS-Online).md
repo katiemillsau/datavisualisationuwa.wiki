@@ -2,10 +2,18 @@
 
 [A Basic Introduction to ArcGIS Online](https://youtu.be/1ks6bk5AC9Y) (1.5 mins)
 
+[Creating a Map in ArcGIS Online](https://youtu.be/U0bAmzSN16E) (1.5 mins)
+
+
+
 
 <img src="https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/exclamationmark.png" width="18" height="18">     Make sure you sign up for a [ArcGIS Public Account](https://www.arcgis.com/home/createaccount.html) before the workshop.
 
 # During the workshop
+
+We will work through the two training examples below in the workshop.
+
+### Training example 1: Visualising a Landgate geographic dataset to discover Aboriginal Heritage Places in the vicinity of UWA and shipwrecks in the Swan River
 
 1. Go to [ArcGIS Online](https://www.arcgis.com/home/index.html)
 
@@ -15,4 +23,7 @@ Can you plot the Aboriginal Heritage Places near UWA? How about the shipwrecks?
 
 Landgate dataset [Aboriginal Heritage Places (DAA-001) dataset](https://catalogue.data.wa.gov.au/dataset/aboriginal-heritage-places)
 
+### Training example 2: Creating a map layer showing the Rose's destinations
+
 Now, let's create our own map using the log from Special Collections.
+
