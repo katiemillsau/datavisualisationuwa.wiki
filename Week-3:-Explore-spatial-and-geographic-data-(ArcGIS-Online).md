@@ -15,13 +15,12 @@ We will work through the two training examples below in the workshop.
 
 ### Training example 1: Visualising a Landgate geographic dataset to discover Aboriginal Heritage Places in the vicinity of UWA and shipwrecks in the Swan River
 
-1. Go to [ArcGIS Online](https://www.arcgis.com/home/index.html)
-
-Add layer from web using a WMS OGC Web Service.
+1. Login to [ArcGIS Online](https://www.arcgis.com/home/index.html)
+2. Save the Landgate dataset [Aboriginal Heritage Places (DAA-001) dataset](https://catalogue.data.wa.gov.au/dataset/aboriginal-heritage-places)
+3. Add layer from web using a WMS OGC Web Service.
 
 Can you plot the Aboriginal Heritage Places near UWA? How about the shipwrecks?
 
-Landgate dataset [Aboriginal Heritage Places (DAA-001) dataset](https://catalogue.data.wa.gov.au/dataset/aboriginal-heritage-places)
 
 ### Training example 2: Creating a map layer showing the Rose's destinations
 
@@ -38,7 +37,9 @@ Now, let's create our own map using the log from Special Collections. We want it
 | 1        | Madras     | 13.083333     | 80.266667     |
 | 2        | Whampoa | 23.099167     | 113.376722     |
 
-_Note that the latitude and longitude need to be recorded in decimal degrees._
+_Note that the latitude and longitude need to be recorded in decimal degrees. To save time, you can download a list of coordinates. A few coordinates are still in degrees, minutes, seconds format and you will need to [convert them](https://data.aad.gov.au/aadc/calc/dms_decimal.cfm)._
 
 4. Open ArcGIS Online and add your data using the Add Layer from File option.
-5. Try changing the symbols and style
+5. Change the symbols and style.
+6. Use the Measure feature to measure the distance in kilometres travelled on one of the Rose's journeys. 
+7. Now, try creating another layer. For example, you could plot your family members' addresses or locations you've visited on holidays.
