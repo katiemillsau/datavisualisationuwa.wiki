@@ -1,5 +1,5 @@
 # Before the workshop
 
-## Omeka
+### Omeka
 
 # During the workshop
