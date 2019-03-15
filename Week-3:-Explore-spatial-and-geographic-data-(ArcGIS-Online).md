@@ -2,6 +2,8 @@
 
 [A Basic Introduction to ArcGIS Online](https://youtu.be/1ks6bk5AC9Y) (1.5 mins)
 
+[Quick Start Guide to ArcGIS Online for Public Accounts](https://www.esri.com/library/brochures/pdfs/quick-start-arcgis-online.pdf)
+
 [Creating a Map in ArcGIS Online](https://youtu.be/U0bAmzSN16E) (1.5 mins)
 
 
