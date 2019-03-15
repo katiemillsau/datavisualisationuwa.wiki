@@ -25,7 +25,7 @@ Landgate dataset [Aboriginal Heritage Places (DAA-001) dataset](https://catalogu
 
 ### Training example 2: Creating a map layer showing the Rose's destinations
 
-Now, let's create our own map using the log from Special Collections.
+Now, let's create our own map using the log from Special Collections. We want it to be similar to the shipwrecks example in Training Example 1, but instead of shipwrecks we want to plot the Rose's destinations on her six voyages. 
 
 1. Open the log for the Rose that we used in Week 1.
 2. Create a new Excel spreadsheet.
@@ -35,6 +35,8 @@ Now, let's create our own map using the log from Special Collections.
 |-------------|------------|------------|------------|
 | 1        | Madras     | 13.083333     | 80.266667     |
 | 2        | Whampoa | 23.099167     | 113.376722     |
+
+_Note that the latitude and longitude need to be recorded in decimal degrees._
 
 4. Open ArcGIS Online and add your data using the Add Layer from File option.
 5. Try changing the symbols and style
