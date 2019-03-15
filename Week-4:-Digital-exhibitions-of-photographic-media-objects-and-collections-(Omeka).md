@@ -10,6 +10,10 @@ Omeka provides open-source web publishing platforms for sharing digital collecti
 
 # During the workshop
 
+### Training example 1: Creating a digital exhibition of the Special Collections Indian Ocean collections.
+
 1. Login to [Omeka](https://www.omeka.net/) and Add a Site
 2. Select Manage Site.
 3. 
+
+### Training example 2: 
