@@ -5,3 +5,5 @@ Welcome to the datavisualisationuwa wiki!
 [Week 2: Interactive visualisation and analysis of large datasets (Tableau)](https://github.com/katiemillsau/datavisualisationuwa/wiki/Week-2:-Interactive-visualisation-and-analysis-of-large-datasets-(Tableau))
 
 [Week 3: Explore spatial and geographic data (ArcGIS Online)](https://github.com/katiemillsau/datavisualisationuwa/wiki/Week-3:-Explore-spatial-and-geographic-data-(ArcGIS-Online))
+
+[Week 4: Digital exhibitions of photographic and media objects and collections (Omeka)](https://github.com/katiemillsau/datavisualisationuwa/wiki/Week-4:-Digital-exhibitions-of-photographic-and-media-objects-and-collections-(Omeka))
