@@ -7,6 +7,8 @@ Sign up for a
 
 # During the workshop
 
+Go to [ArcGIS Online](https://www.arcgis.com/home/index.html)
+
 Add layer from web using a WMS OGC Web Service.
 
 Can you plot the Aboriginal Heritage Places near UWA? How about the shipwrecks?
