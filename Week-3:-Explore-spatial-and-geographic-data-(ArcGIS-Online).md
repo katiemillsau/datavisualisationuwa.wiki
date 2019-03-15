@@ -25,6 +25,8 @@ Landgate dataset [Aboriginal Heritage Places (DAA-001) dataset](https://catalogu
 
 ### Training example 2: Creating a map layer showing the Rose's destinations
 
+![The Rose's destinations plotted on a map](https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/Rose%20locations.PNG)
+
 Now, let's create our own map using the log from Special Collections. We want it to be similar to the shipwrecks example in Training Example 1, but instead of shipwrecks we want to plot the Rose's destinations on her six voyages. 
 
 1. Open the log for the Rose that we used in Week 1.
