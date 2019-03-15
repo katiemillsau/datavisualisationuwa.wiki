@@ -48,7 +48,7 @@ Now, let's create our own map using the log from Special Collections. We want it
 | 1        | Madras     | 13.083333     | 80.266667     |
 | 2        | Whampoa | 23.099167     | 113.376722     |
 
-_Note that the latitude and longitude need to be recorded in decimal degrees. To save time, you can download a list of coordinates. A few coordinates are still in degrees, minutes, seconds format and you will need to [convert them](https://data.aad.gov.au/aadc/calc/dms_decimal.cfm)._
+_Note that the latitude and longitude need to be recorded in decimal degrees. To save time, you can [download a list of coordinates](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%203%20files/The%20Rose%201787-1800%20data%20locations.xlsx). A few coordinates are still in degrees, minutes, seconds format and you will need to [convert them](https://data.aad.gov.au/aadc/calc/dms_decimal.cfm)._
 
 4. Open ArcGIS Online and add your data using the Add Layer from File option.
 5. Change the symbols and style.
