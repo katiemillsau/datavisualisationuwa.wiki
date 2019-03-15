@@ -3,11 +3,11 @@
 [A Basic Introduction to ArcGIS Online](https://youtu.be/1ks6bk5AC9Y) (1.5 mins)
 
 
-Sign up for a 
+<img src="https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/exclamationmark.png" width="18" height="18">     Make sure you sign up for a [ArcGIS Public Account](https://www.arcgis.com/home/createaccount.html) before the workshop.
 
 # During the workshop
 
-Go to [ArcGIS Online](https://www.arcgis.com/home/index.html)
+1. Go to [ArcGIS Online](https://www.arcgis.com/home/index.html)
 
 Add layer from web using a WMS OGC Web Service.
 
