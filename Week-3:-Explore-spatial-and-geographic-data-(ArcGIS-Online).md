@@ -15,11 +15,13 @@ We will work through the two training examples below in the workshop.
 
 ### Training example 1: Visualising a Landgate geographic dataset to discover Aboriginal Heritage Places in the vicinity of UWA and shipwrecks in the Swan River
 
+The Swan River, or Derbarl Yerrigan, is recognised as an Aboriginal heritage place and is protected under the Aboriginal Heritage Act 1972. Let's plot all the Aboriginal Heritage Places near UWA. 
+
 1. Login to [ArcGIS Online](https://www.arcgis.com/home/index.html)
 2. Save the Landgate dataset [Aboriginal Heritage Places (DAA-001) dataset](https://catalogue.data.wa.gov.au/dataset/aboriginal-heritage-places)
 3. Add layer from web using a WMS OGC Web Service.
 
-Can you plot the Aboriginal Heritage Places near UWA? How about the shipwrecks?
+Did you know there are around 20 shipwrecks in the Swan and Canning River?How about the shipwrecks?
 
 
 ### Training example 2: Creating a map layer showing the Rose's destinations
