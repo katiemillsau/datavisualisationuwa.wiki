@@ -32,7 +32,7 @@ Now, let's create our own map using the log from Special Collections. We want it
 
 1. Open the log for the Rose that we used in Week 1.
 2. Create a new Excel spreadsheet.
-3. Prepare a CSV file with the following structure:
+3. Prepare the data from the log as a CSV file with the following structure:
 
 | __ID__ | __Name__ | __Latitude__ | __Longitude__ |
 |-------------|------------|------------|------------|
