@@ -43,3 +43,5 @@ _Note that the latitude and longitude need to be recorded in decimal degrees. To
 5. Change the symbols and style.
 6. Use the Measure feature to measure the distance in kilometres travelled on one of the Rose's journeys. 
 7. Now, try creating another layer. For example, you could plot your family members' addresses or locations you've visited on holidays.
+
+_You can replace the Latitude and Longitude columns with Street Address, City, State and Zip Code when preparing the CSV file if you're trying to plot addresses._
