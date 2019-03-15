@@ -27,3 +27,11 @@ Landgate dataset [Aboriginal Heritage Places (DAA-001) dataset](https://catalogu
 
 Now, let's create our own map using the log from Special Collections.
 
+1. Open the log for the Rose that we used in Week 1.
+2. Open a new Excel spreadsheet.
+3. Prepare a CSV file with the following structure:
+
+| __ID__ | __Name__ | __Latitude__ | __Longitude__ |
+|-------------|------------|------------|------------|
+| Cat         | Soccer     | Apple      | Apple      |
+| Dog         | Basketball | Orange     | Apple      |
