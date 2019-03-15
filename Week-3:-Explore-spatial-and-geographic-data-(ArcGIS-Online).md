@@ -4,6 +4,8 @@ GIS
 
 ### ArcGIS Online
 
+ArcGIS Online is a cloud-based mapping and analysis solution that you can use to make maps, analyse data, and share and collaborate. 
+
 [A Basic Introduction to ArcGIS Online](https://youtu.be/1ks6bk5AC9Y) (1.5 mins)
 
 [Quick Start Guide to ArcGIS Online for Public Accounts](https://www.esri.com/library/brochures/pdfs/quick-start-arcgis-online.pdf)
@@ -13,7 +15,7 @@ GIS
 
 
 
-<img src="https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/exclamationmark.png" width="18" height="18">     Make sure you sign up for a [ArcGIS Public Account](https://www.arcgis.com/home/createaccount.html) before the workshop.
+<img src="https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/exclamationmark.png" width="18" height="18">     Make sure you sign up for a [ArcGIS Public Account](https://www.arcgis.com/home/createaccount.html) before the workshop. A Public Account provides a limited set of functionality. You can use and create maps, and share your maps and apps with everyone publicly and is for noncommercial use only.
 
 # During the workshop
 
