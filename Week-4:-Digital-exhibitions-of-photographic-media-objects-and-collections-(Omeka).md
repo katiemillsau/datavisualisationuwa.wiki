@@ -12,7 +12,6 @@ Omeka provides open-source web publishing platforms for sharing digital collecti
 
 ### Training example 1: Creating a digital exhibition of illustrations of Australian flowering plants from volumes held in the Special Collections.
 
-![Australian flowering plants](https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/ausfloweringplants1.PNG)
 
 ![Australian flowering plants](https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/ausfloweringplants2.PNG)
 
