@@ -10,10 +10,14 @@ Omeka provides open-source web publishing platforms for sharing digital collecti
 
 # During the workshop
 
-### Training example 1: Creating a digital exhibition of the Special Collections Indian Ocean collections.
+### Training example 1: Creating a digital exhibition of illustrations of Australian flowering plants from volumes held in the Special Collections.
 
-1. Login to [Omeka](https://www.omeka.net/) and Add a Site
-2. Select Manage Site.
-3. 
+1. Download the flowering plant illustrations data set.
+2. Login to [Omeka](https://www.omeka.net/) and Add a Site. Note that you cannot change your site 
+3. Select Manage Site.
+3. Add the photographs as Items by filling out the Dublin Core metadata, choosing item type metadata, adding the file, and adding tags. 
+4. You might like to create separate collections for the banksias and the orchids.
+5. Now, go to Plugins and install the Exhibits Builder.
+6. Create an Exhibit on Australian flowering plants. 
 
 ### Training example 2: 
