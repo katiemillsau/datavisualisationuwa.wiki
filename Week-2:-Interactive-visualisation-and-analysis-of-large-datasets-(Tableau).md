@@ -9,11 +9,14 @@ Tableau Public is a free service that lets anyone publish interactive data visua
 
 <img src="https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/exclamationmark.png" width="18" height="18">     You will need to go to the Tableau Public site and [Download the App](https://public.tableau.com/en-us/s/) before the workshop.
 
+1. Sign up for a [MyJSTOR account](https://www.jstor.org/action/showLogin?redirectUri=/).
+2. Create your own dataset on [JSTOR Data for Research](https://www.jstor.org/dfr/). Note that it can take up to 2 hours for a dataset to be e-mailed to you. 
+3. Convert your XML file to an Excel spreadsheet by opening Excel and selecting Data > From Other Sources > From XML Data Import. Find your file and allow Excel to create a schema based on the XML source data. Save a copy of your spreadsheet. 
+
 # During the workshop
 
 ### Training example 1: 
 
-1. Prepare the data in the 
-2. Open Tableau Public.
-3. Connect to a Microsoft Excel file
-4. Click on Sheet 1 to Go To Worksheet
+1. Open Tableau Public.
+2. Connect to a Microsoft Excel file and select the JSTOR data you prepared earlier.
+3. Click on Sheet 1 to Go To Worksheet
