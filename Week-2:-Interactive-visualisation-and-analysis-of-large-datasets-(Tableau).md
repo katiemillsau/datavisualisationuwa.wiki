@@ -7,11 +7,12 @@ Tableau Public is a free service that lets anyone publish interactive data visua
 
 [Tableau Public Overview](https://youtu.be/gIDVoPi47Ko) (7 mins)
 
-<img src="https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/exclamationmark.png" width="18" height="18">     You will need to go to the Tableau Public site and [Download the App](https://public.tableau.com/en-us/s/) before the workshop.
+<img src="https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/exclamationmark.png" width="18" height="18">     
 
-1. Sign up for a [MyJSTOR account](https://www.jstor.org/action/showLogin?redirectUri=/).
-2. Create your own dataset on [JSTOR Data for Research](https://www.jstor.org/dfr/). Note that it can take up to 2 hours for a dataset to be e-mailed to you. 
-3. Convert your XML file to an Excel spreadsheet by opening Excel and selecting Data > From Other Sources > From XML Data Import. Find your file and allow Excel to create a schema based on the XML source data. Save a copy of your spreadsheet. 
+1. You will need to go to the Tableau Public site and [Download the App](https://public.tableau.com/en-us/s/) before the workshop.
+2. Sign up for a [MyJSTOR account](https://www.jstor.org/action/showLogin?redirectUri=/).
+3. Create your own dataset on [JSTOR Data for Research](https://www.jstor.org/dfr/). Note that it can take up to 2 hours for a dataset to be e-mailed to you. Make sure you check your Junk E-Mail folder!
+4. Convert your XML file to an Excel spreadsheet by opening Excel and selecting Data > From Other Sources > From XML Data Import. Find your file and allow Excel to create a schema based on the XML source data. Save a copy of your spreadsheet. 
 
 # During the workshop
 
