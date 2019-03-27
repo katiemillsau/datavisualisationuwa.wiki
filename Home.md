@@ -10,4 +10,4 @@ Welcome to the datavisualisationuwa wiki!
 
 Week 5:
 
-Week 6: Machine learning for image analysis
+Week 6: Machine learning for image analysis (Vision API)
