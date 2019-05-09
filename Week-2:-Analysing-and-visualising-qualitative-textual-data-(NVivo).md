@@ -19,7 +19,7 @@
 4. Navigate to the Word documents and Open.
 5. Double-click on one of the interviews to open and view.
 6. Let’s use the auto-coding feature to structure the interviews. Auto-coding relies on paragraphs and paragraph styles.
-7. Highlight all the interviews under the 'Internals' heading and then select 'Analyze' and 'Auto Code'.
+7. Highlight all the interviews under the 'Internals' heading and then right-click on them and select 'Auto Code'.
 8. In the Auto Code Wizard, select that you're going to 'Use the source style or structure'. 
 9. Follow the Auto Code Wizard instructions to create a note for each paragraph style you have used. 
 
