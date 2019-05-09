@@ -10,4 +10,4 @@ Welcome to the datavisualisationuwa wiki!
 
 [Week 5: Interactive visualisation and analysis of large datasets (Tableau)](https://github.com/katiemillsau/datavisualisationuwa/wiki/Week-5:-Interactive-visualisation-and-analysis-of-large-datasets-(Tableau))
 
-Week 6: Machine learning for image analysis (Vision API)
+[Week 6: Machine learning for image analysis (Vision API)](https://github.com/katiemillsau/datavisualisationuwa/wiki/Week-6:-Machine-learning-for-image-analysis-(Vision-API))
