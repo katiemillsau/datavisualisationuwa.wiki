@@ -13,6 +13,8 @@
 
 ### Training example 1: 
 
+We’ll be working with transcribed text from student interviews about CARS.
+
 1. Let's prepare the interview data before we open it in NVivo. Open the interview transcriptions. Questions should be formatted in Heading style 1 and speakers' names should be formatted in Heading style 2. 
 2. Open NVivo Plus 12.
 3. Select Data > Documents.
