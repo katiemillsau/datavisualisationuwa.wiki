@@ -38,7 +38,7 @@ The Swan River, or Derbarl Yerrigan, is recognised as an Aboriginal heritage pla
 
 ![The Rose's destinations plotted on a map](https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/Rose%20locations.PNG)
 
-Now, let's create our own map using the Admiral Gardner's [ship log](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%201%20files/Log%20for%20the%20Admiral%20Gardner%201787-1800.docx) from Special Collections. We want it to be similar to the shipwrecks example in Training Example 1, but instead of shipwrecks we want to plot the Admiral Gardner's destinations on her six voyages. See the screenshot above showing the locations visited by another East India 
+The 'Admiral Gardner' was an East Indiaman that made 5 voyages between 1797-1809. We are going to create a geographic visualisation of the Admiral Gardner's voyages using data from the [log book](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%201%20files/Log%20for%20the%20Admiral%20Gardner%201787-1800.docx) from Special Collections. We want it to be similar to the shipwrecks example in Training Example 1, but instead of shipwrecks we want to plot the Admiral Gardner's destinations on her 5 voyages. See the example screenshot above showing the locations visited by another East Indiaman, the 'Rose'.
 
 1. Open the log for the Admiral Gardner.
 2. Create a new Excel spreadsheet.
