@@ -8,6 +8,6 @@ Welcome to the datavisualisationuwa wiki!
 
 [Week 4: Digital exhibitions of photographic and media objects and collections (Omeka)](https://github.com/katiemillsau/datavisualisationuwa/wiki/Week-4:-Digital-exhibitions-of-photographic-and-media-objects-and-collections-(Omeka))
 
-Week 5: Interactive visualisation and analysis of large datasets (Tableau)
+[Week 5: Interactive visualisation and analysis of large datasets (Tableau)](https://github.com/katiemillsau/datavisualisationuwa/wiki/Week-5:-Interactive-visualisation-and-analysis-of-large-datasets-(Tableau))
 
 Week 6: Machine learning for image analysis (Vision API)
