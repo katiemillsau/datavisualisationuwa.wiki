@@ -34,13 +34,13 @@ The Swan River, or Derbarl Yerrigan, is recognised as an Aboriginal heritage pla
 
 
 
-### Training example 2: Creating a map layer showing the Rose's destinations
+### Training example 2: Creating a map layer showing the Admiral Gardner's destinations
 
 ![The Rose's destinations plotted on a map](https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/Rose%20locations.PNG)
 
-Now, let's create our own map using the [ship log](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%201%20files/Log%20for%20the%20Rose%201787-1800.docx) from Special Collections that we used in Week 1. We want it to be similar to the shipwrecks example in Training Example 1, but instead of shipwrecks we want to plot the Rose's destinations on her six voyages. 
+Now, let's create our own map using the [ship log](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%201%20files/Log%20for%20the%20Rose%201787-1800.docx) from Special Collections. We want it to be similar to the shipwrecks example in Training Example 1, but instead of shipwrecks we want to plot the Admiral Gardner's destinations on her six voyages. 
 
-1. Open the log for the Rose that we used in Week 1.
+1. Open the log for the Admiral Gardner.
 2. Create a new Excel spreadsheet.
 3. Prepare the data from the log as a CSV file with the following structure:
 
@@ -53,7 +53,7 @@ _Note that the latitude and longitude need to be recorded in decimal degrees. To
 
 4. Open ArcGIS Online and add your data using the Add Layer from File option.
 5. Change the symbols and style.
-6. Use the Measure feature to measure the distance in kilometres travelled on one of the Rose's journeys. 
+6. Use the Measure feature to measure the distance in kilometres travelled on one of the Admiral Gardner's journeys. 
 7. Now, try creating another layer. For example, you could plot your family members' addresses or locations you've visited on holidays.
 
 _You can replace the Latitude and Longitude columns with Street Address, City, State and Zip Code when preparing the CSV file if you're trying to plot addresses._
