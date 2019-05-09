@@ -3,13 +3,10 @@
 
 ## NVivo
 
-Tableau Public is a free service that lets anyone publish interactive data visualizations to the web.
 
-[Tableau Public Overview](https://youtu.be/gIDVoPi47Ko) (7 mins)
+[Introduction to Text Analysis with NVivo 11 for Windows](https://youtu.be/SgY0MNdKVwM) (40 mins)
 
-<img src="https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/exclamationmark.png" width="18" height="18">     
-
-1. You will need to go to the Tableau Public site and [Download the App](https://public.tableau.com/en-us/s/) before the workshop.
+<img src="https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/exclamationmark.png" width="18" height="18">     You will need to send a ServiceDesk asking Uni It to install NVivo on your laptop before the workshop.
 
 
 # During the workshop
@@ -17,3 +14,8 @@ Tableau Public is a free service that lets anyone publish interactive data visua
 ### Training example 1: 
 
 1. Open NVivo Plus 12.
+2. Select Data > Documents.
+3. Navigate to the Word documents and Open.
+4. Double-click on one of the interviews to open and view.
+5. Let’s use the auto-coding feature to structure the interviews. 
+
