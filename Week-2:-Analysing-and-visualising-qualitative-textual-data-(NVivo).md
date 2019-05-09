@@ -13,9 +13,13 @@
 
 ### Training example 1: 
 
-1. Open NVivo Plus 12.
-2. Select Data > Documents.
-3. Navigate to the Word documents and Open.
-4. Double-click on one of the interviews to open and view.
-5. Let’s use the auto-coding feature to structure the interviews. 
+1. Let's prepare the interview data before we open it in NVivo. Open the interview transcriptions. Questions should be formatted in Heading style 1 and speakers' names should be formatted in Heading style 2. 
+2. Open NVivo Plus 12.
+3. Select Data > Documents.
+4. Navigate to the Word documents and Open.
+5. Double-click on one of the interviews to open and view.
+6. Let’s use the auto-coding feature to structure the interviews. Auto-coding relies on paragraphs and paragraph styles.
+7. Highlight all the interviews under the 'Internals' heading and then select 'Analyze' and 'Auto Code'.
+8. In the Auto Code Wizard, select that you're going to 'Use the source style or structure'. 
+9. Follow the Auto Code Wizard instructions to create a note for each paragraph style you have used. 
 
