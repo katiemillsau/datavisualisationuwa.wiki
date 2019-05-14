@@ -41,7 +41,7 @@ We’ll be working with transcribed text from student interviews about CARS.
 
 Using NVivo for a literature review.
 
-### Demo
+### Demo:
 
 1. Social media example using Twitter.
 2. Authorise application
