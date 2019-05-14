@@ -35,7 +35,7 @@ We’ll be working with transcribed text from student interviews about CARS.
 14. If there is a particular word you would like to explore further, right-click on the word in the cloud and select Run Text Search Query for ...
 15. You can see the word in context and also view the Word Tree that groups together words that appear frequently together.
 
-### Training example 1: 
+### Training example 2: 
 
 1. Social media example using Twitter.
 2. Authorise application
