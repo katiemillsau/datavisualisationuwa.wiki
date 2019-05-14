@@ -10,6 +10,7 @@
 [Introduction to Text Analysis with NVivo 11 for Windows](https://youtu.be/SgY0MNdKVwM) (40 mins)
 
 <img src="https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/exclamationmark.png" width="18" height="18">     You will need to send a ServiceDesk asking Uni It to install NVivo on your laptop before the workshop.
+Please also install the [NCapture for NVivo](https://chrome.google.com/webstore/detail/ncapture/lgomjifbpjfhpodjhihemafahhmegbek?hl=en) Chrome extension. 
 
 
 # During the workshop
@@ -34,3 +35,8 @@ We’ll be working with transcribed text from student interviews about CARS.
 14. If there is a particular word you would like to explore further, right-click on the word in the cloud and select Run Text Search Query for ...
 15. You can see the word in context and also view the Word Tree that groups together words that appear frequently together.
 
+### Training example 1: 
+
+1. Social media example using Twitter.
+2. Authorise application
+3. Import > NCapture
