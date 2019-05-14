@@ -3,6 +3,8 @@
 
 ## NVivo
 
+[NVivo 12 Overview](https://youtu.be/Ha_fypPBHGA) (1 min)
+
 [Analysis in NVivo 12 (Windows)](https://youtu.be/TFj2UCjskt4) (1 min)
 
 [Introduction to Text Analysis with NVivo 11 for Windows](https://youtu.be/SgY0MNdKVwM) (40 mins)
