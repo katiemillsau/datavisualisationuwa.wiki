@@ -39,6 +39,10 @@ We’ll be working with transcribed text from student interviews about CARS.
 
 ### Training example 2: 
 
+Using NVivo for a literature review.
+
+### Demo
+
 1. Social media example using Twitter.
 2. Authorise application
 3. Import > NCapture
