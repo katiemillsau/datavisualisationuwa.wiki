@@ -40,3 +40,4 @@ We’ll be working with transcribed text from student interviews about CARS.
 1. Social media example using Twitter.
 2. Authorise application
 3. Import > NCapture
+4. View the Chart to see the Number of references by Username. Can you tell who is the most prolific tweeter about data visualisation?
