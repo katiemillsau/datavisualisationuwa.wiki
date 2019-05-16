@@ -17,9 +17,9 @@ Congratulations you now have $300 credit to experiment with the Google Cloud Pla
 # During the workshop
 
 ## What trying to achieve in the workshop
-The situation is the digital archive has lots of images (10,000+) of buildings around the campus 
+The situation is the digital archive has lots of over 10,000 images of buildings around the campus with no annotations or metadata.
 
-Instead of paying some poor student to manually classify the images, we will instead train google cloud platform (GCP) to do it. As well as classifying the building, GCP will also provide an estimate probability the guess is correct. This is helpful in flagging any potential mis-classifications. 
+Instead of paying some poor student to manually classify the images, we will train google cloud platform (GCP) to do it. As well as classifying the building, GCP will also provide an estimate probability the guess is correct. This is helpful in flagging any potential mis-classifications. 
 
 ## How it works
 
@@ -27,9 +27,9 @@ Google will start with its existing image recognition system and use the images 
 
 The steps are
 1. Create a google project
-2. Set up the cloud storage for all the training images to be stored in
-3. Set up the machine learning service that process the images
-4. Connect the machine learning service and the cloud storage together
-5. Upload the images to the cloud storage
-6. Train the machine learning service
-7. See if it works!
+1. Set up the cloud storage for all the training images to be stored in
+1. Set up the machine learning service that process the images
+1. Connect the machine learning service and the cloud storage together
+1. Upload the images to the cloud storage
+1. Train the machine learning service
+1. See how well it works!
