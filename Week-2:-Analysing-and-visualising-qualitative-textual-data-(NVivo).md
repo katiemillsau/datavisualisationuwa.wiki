@@ -17,4 +17,19 @@ If you have a Twitter account and would like to follow along with the social med
 
 # During the workshop
 
-Coming soon!
+### Training example 1: 
+
+
+
+We’ll be working with transcribed text from student interviews about CARS.
+
+1. Let's prepare the interview data before we open it in NVivo. Open the interview transcriptions. Questions should be formatted in Heading style 1 and speakers' names should be formatted in Heading style 2. 
+2. Open NVivo Plus 12.
+3. Select Import > Files (Data). Navigate to the Word documents and Open.
+5. Double-click on one of the interviews to open and view.
+6. Let’s use the auto-coding feature to structure the interviews. Auto-coding relies on paragraphs and paragraph styles.
+7. Highlight all the interviews and then right-click on them and select 'Auto Code'.
+8. In the Auto Code Wizard, experiment by auto coding themes and sentiment. 
+9. Now, let's create a word frequency query. Select Explore > Word Frequency to analyse frequently used words and phrases in the interviews. Explore the different visualisations available. 
+10. If there is a particular word you would like to explore further, right-click on the word in the cloud and select Run Text Search Query for ...
+15. You can see the word in context and also view the Word Tree that groups together words that appear frequently together.
