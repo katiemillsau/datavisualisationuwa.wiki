@@ -34,3 +34,8 @@ We’ll be working with transcribed text from student interviews about CARS. The
 10. If there is a particular word you would like to explore further, right-click on the word in the cloud and select Run Text Search Query for ... You can see the word in context and also view the Word Tree that groups together words that appear frequently together.
 11. Create a node by clicking Save Results, then Create Results as new Code or Case. 
 12. You can also add/create a node directly from the interview text. Open one of the interviews by clicking on Files, highlight some text and right-click. Then select Code > New Node.
+
+### Training example 2: 
+
+
+Now, we're going to practise using NVivo during a literature review.
