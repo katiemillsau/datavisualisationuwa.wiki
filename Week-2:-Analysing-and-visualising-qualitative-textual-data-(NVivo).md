@@ -39,3 +39,6 @@ We’ll be working with transcribed text from student interviews about CARS. The
 
 
 Now, we're going to practise using NVivo during a literature review.
+
+
+### Demo: Using NVivo to analyse social networks. 
