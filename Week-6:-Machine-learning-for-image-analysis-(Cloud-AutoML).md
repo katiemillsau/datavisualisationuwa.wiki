@@ -9,7 +9,7 @@ If you don't have a google account go to [[https://accounts.google.com/Login]] a
 1. Go to [[https://console.cloud.google.com/home/dashboard]]
 1. Once you are logged in you should see the dashboard
 1. At the top of the dashboard should be an offer to activate $300 credit 
- * image
+ * [[https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/wiki_images/free_trial_credits.png]]
 1. Select Activate button
 
 Congratulations you now have $300 credit to experiment with the Google Cloud Platform. 
@@ -37,7 +37,30 @@ The steps are
 
 ## Create a google project
 
+1. [Sign into your google account](https://accounts.google.com/login)
+1. [Go to google cloud platform](https://console.cloud.google.com/home/dashboard)
+1. Select the drop down box next to Google Cloud platform text
+ 1. Image
+1. Select New Project
+ 1. Image
+1. Enter project name
+1. Press Create
+1. Make a copy of the project id, it will be used later
+ 1. <screenshot where to find project-id>
+ 1. the project id will 
+
 ## Set up the cloud storage
+Google stores the cloud data in Cloud Storage Buckets. Each bucket is its own file system.
+
+The following will create a bucket with the name `project id-vcm`
+
+1. go to storage web interface - https://console.cloud.google.com/storage/browser 
+1. Select Create bucket
+1. Enter the name `project id-vcm`
+    * E.g `test-setup-project-240003-vcm`
+1. Select type Regional
+1. Select region: US Central 1
+1. Press Create
 
 ## Set up the machine learning service
 
