@@ -33,17 +33,23 @@ We’ll be working with transcribed text from student interviews about CARS. The
 9. Now, let's create a word frequency query. Select Explore > Word Frequency to analyse frequently used words and phrases in the interviews. Explore the different visualisations available. 
 10. If there is a particular word you would like to explore further, right-click on the word in the cloud and select Run Text Search Query for ... You can see the word in context and also view the Word Tree that groups together words that appear frequently together.
 11. Create a node by clicking Save Results, then Create Results as new Code or Case. 
-12. You can also add/create a node directly from the interview text. Open one of the interviews by clicking on Files, highlight some text and right-click. Then select Code > New Node.
 
 ### Training example 2: 
 
 
 Now, we're going to practise using NVivo during a literature review.
 
+1. Open the Week 2 EndNote Library and export all references as a .xml file.
+2. Open NVivo and Import > EndNote.
+3. Check the import settings and then Import. You might like to change 'Name by' to Author and Year.
+3. This time we're going to create our own nodes. Open one of the papers by clicking on Files, highlight some text and right-click. Then select Code > New Node.
+4. One of the references didn't have the full-text attached. Find that reference under the Externals folder in the menu. 
+5. Now, add some notes to this reference by double-clicking on the file and then 'Click to edit'.
+
 
 ### Demo: Using NVivo to analyse social networks. 
 
-![The Rose's destinations plotted on a map](https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/social-media-3846597_960_720.png)
+![Image of social network map](https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/social-media-3846597_960_720.png)
 
 1. Install the NCapture for NVivo Chrome extension.
 2. Log in to Twitter.
