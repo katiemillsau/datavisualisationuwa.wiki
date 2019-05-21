@@ -43,6 +43,7 @@ Now, we're going to practise using NVivo during a literature review.
 
 ### Demo: Using NVivo to analyse social networks. 
 
+![The Rose's destinations plotted on a map](https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/social-media-3846597_960_720.png)
 
 1. Install the NCapture for NVivo Chrome extension.
 2. Log in to Twitter.
