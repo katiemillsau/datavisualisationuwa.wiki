@@ -30,10 +30,10 @@ The steps are
 1. [Set up the cloud storage for all the training images to be stored in](#set-up-the-cloud-storage)
 1. [Set up the machine learning service that process the images](#set-up-the-machine-learning-service)
 1. [Connect the machine learning service and the cloud storage together](#connect-the-machine-learning-service-and-the-cloud-storage-together)
-1. [Upload the images to the cloud storage](#Upload the images to the cloud storage)
-1. [Set up the csv file that specifies the images and their classification](Set up the csv file)
-1. [Train the machine learning service](#Train the machine learning service)
-1. [See how well it works!](#See how well it works!)
+1. [Upload the images to the cloud storage](#upload-the-images-to-the-cloud-storage)
+1. [Set up the csv file that specifies the images and their classification](#set-up-the-csv-file)
+1. [Train the machine learning service](#train-the-machine-learning-service)
+1. [See how well it works!](#see-how-well-it-works)
 
 ## Create a google project
 
