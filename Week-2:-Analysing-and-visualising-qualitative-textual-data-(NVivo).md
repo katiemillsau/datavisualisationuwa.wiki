@@ -23,7 +23,7 @@ If you have a Twitter account and would like to follow along with the social med
 
 We’ll be working with transcribed text from student interviews about CARS. The interview data is on a USB that will be handed around in the session. 
 
-1. Let's prepare the interview data before we open it in NVivo. Open the interview transcriptions. Questions should be formatted in Heading style 1 and speakers' names should be formatted in Heading style 2. One of the interviews has been left unformatted. 
+1. Let's prepare the interview data before we open it in NVivo. Open the interview transcripts. Questions should be formatted in Heading style 1 and speakers' names should be formatted in Heading style 2. One of the interviews has been left unformatted. 
 2. Open NVivo Plus 12.
 3. Select Import > Files (Data). Navigate to the Word documents and Open.
 5. Double-click on one of the interviews to open and view.
@@ -42,3 +42,15 @@ Now, we're going to practise using NVivo during a literature review.
 
 
 ### Demo: Using NVivo to analyse social networks. 
+
+
+1. Install the NCapture for NVivo Chrome extension.
+2. Log in to Twitter.
+3. Conduct a Twitter search. I'm going to search for 'data visualisation'.
+4. Select the NCapture extension from the top ribbon and accept the license agreement.
+5. Capture Tweets as Dataset and Authorize app to continue.
+6. Wait until you see a green box on top of the NCapture icon. You can check the progress by selecting Show capture progress page.
+7. Save the NVCX file that has been created.
+8. Open NVivo and select Import > NCapture.
+9. Navigate to the folder and open your NVCX file.
+10. Now experiment with auto-coding and visualising these tweets using NVivo. See if you can visualise the usernames of the top accounts tweeting about data visualisation. 
