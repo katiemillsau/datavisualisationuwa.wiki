@@ -26,14 +26,14 @@ Instead of paying some poor student to manually classify the images, we will tra
 Google will start with its existing image recognition system and use the images you provide to train it to recognise the buildings. The model that is created is then used to classify the buildings.
 
 The steps are
-1. Create a google project
-1. Set up the cloud storage for all the training images to be stored in
-1. Set up the machine learning service that process the images
-1. Connect the machine learning service and the cloud storage together
-1. Upload the images to the cloud storage
-1. Set up the csv file that specifies the images and their classification
-1. Train the machine learning service
-1. See how well it works!
+1. [Create a google project](#create-a-google-project)
+1. [Set up the cloud storage for all the training images to be stored in](#set-up-the-cloud-storage)
+1. [Set up the machine learning service that process the images](#set-up-the-machine-learning-service)
+1. [Connect the machine learning service and the cloud storage together](#connect-the-machine-learning-service-and-the-cloud-storage-together)
+1. [Upload the images to the cloud storage](#Upload the images to the cloud storage)
+1. [Set up the csv file that specifies the images and their classification](Set up the csv file)
+1. [Train the machine learning service](#Train the machine learning service)
+1. [See how well it works!](#See how well it works!)
 
 ## Create a google project
 
