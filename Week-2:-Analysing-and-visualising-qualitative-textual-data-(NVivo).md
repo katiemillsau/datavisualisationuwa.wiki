@@ -45,6 +45,11 @@ Now, we're going to practise using NVivo during a literature review.
 3. This time we're going to create our own nodes. Open one of the papers by clicking on Files, highlight some text and right-click. Then select Code > New Node.
 4. One of the references didn't have the full-text attached. Find that reference under the Externals folder in the menu. 
 5. Now, add some notes to this reference by double-clicking on the file and then 'Click to edit'.
+6. Create some auto-coded themes for these files. We're going to use these to create auto-summaries.
+7. Go back to Files and select all. Then right-click and select Create as > Cases.
+8. With the files highlighted, select Create > Framework Matrix. Under Rows, select the Cases you just created. under Columns, select the auto-coded themes under Nodes.
+9. Open and undock your Framework Matrix.
+10. Select Analyze > Auto Summarize.
 
 
 ### Demo: Using NVivo to analyse social networks. 
