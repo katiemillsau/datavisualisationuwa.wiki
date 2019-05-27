@@ -1,5 +1,4 @@
 # Before the workshop
-
 ## Set up your google account on Google Cloud Platform
 
 ### If you don't have a google account create one
@@ -123,7 +122,7 @@ Download the zip files listed here and extract them into their own directory
     * hackett
     * other
 
-# Upload the images to the cloud storage
+### Upload the images to the cloud storage
 1. Click on the reid directory
 1. Click on upload
 1. Use the file browser to go where you extracted the reid library images and select them all
@@ -131,13 +130,43 @@ Download the zip files listed here and extract them into their own directory
 1. Wait for the upload to complete. 
 1. Repeat for the hackett and other directories
 
-## Set up the csv file
+### Set up the csv file
 The machine learning service uses a csv file to relate a specific image with the classification of the image, i.e. in this case where it is Reid Libary, Hackett building or another building.  
 
 The csv has two columns. The first column is the full path to the image, it looks something like `gs:\...`. The second column is the label of the image. In this case it will either be `reid`, `hackett` or `other`. The columns don't have headings.
 
+A starting csv file with a file names and labels is already set up on github. You just need to replace the text `bucketname` with the real path of the bucket. 
 
+You can find the path of the bucket by: 
+1. Get the bucket address 
+1. Go to overview 
+1. Copy the address in link for gsutil
 
-## Train the machine learning service
+### Upload the csv file
+Go to the storage bucket top level folder
+Upload the csv file there
 
-## See how well it works!
+## Train and test the predictive model
+
+### Train the machine learning service
+#### Import the images
+1. Go to the AutoML vision page - https://cloud.google.com/automl/ui/vision
+1. Click new dataset
+1. Specify name
+1. Specify the location of the csv file - gs://<bucket path>/building.csv
+1. Click create dataset
+1. This make a take a few minutes at there will be a report of any errors and gallery of the processed images
+
+#### Train the model
+1. Click on Train
+1. Select Train model
+    1. Select the cloud hosting
+    1. Make sure free option is selected
+1. Click Train
+1. This will take between 5-10 minutes
+
+### See how well it works!
+Using some images of Reid, Hackett and other building test to see if it gives the correct result
+
+1. Select the Predict tab
+1. Upload images and see what result it gives
