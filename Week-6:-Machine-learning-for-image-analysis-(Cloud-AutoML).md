@@ -25,18 +25,26 @@ Instead of paying some poor student to manually classify the images, we will tra
 
 Google will start with its existing image recognition system and use the images you provide to train it to recognise the buildings. The model that is created is then used to classify the buildings.
 
-The steps are
-1. [Create a google project](#create-a-google-project)
-1. [Set up the cloud storage for all the training images to be stored in](#set-up-the-cloud-storage)
-1. [Set up the machine learning service that process the images](#set-up-the-machine-learning-service)
-1. [Connect the machine learning service and the cloud storage together](#connect-the-machine-learning-service-and-the-cloud-storage-together)
-1. [Upload the images to the cloud storage](#upload-the-images-to-the-cloud-storage)
-1. [Set up the csv file that specifies the images and their classification](#set-up-the-csv-file)
-1. [Train the machine learning service](#train-the-machine-learning-service)
-1. [See how well it works!](#see-how-well-it-works)
+The steps are:
+1. Set up Google Cloud Platform to analyse the images
+    1. [Create a google project](#create-a-google-project)
+    1. [Set up the cloud storage for all the training images to be stored in](#set-up-the-cloud-storage)
+    1. [Enable the machine learning service that process the images](#set-up-the-machine-learning-service)
+    1. [Connect the machine learning service and the cloud storage together](#connect-the-machine-learning-service-and-the-cloud-storage-together)
+1. Set up the training images
+    1. [Get the images from github]
+    1. [Create the folders on Google cloud bucket]
+    1. [Upload the images to the cloud storage](#upload-the-images-to-the-cloud-storage)
+    1. [Set up the csv file that specifies the images and their classification](#set-up-the-csv-file)
+    1. [Upload the csv file to the cloud storage]
+1. Train and test the predictive model
+    1. [Train the machine learning service](#train-the-machine-learning-service)
+    1. [Test how well it works!](#see-how-well-it-works)
 
-## Create a google project
+## Set up Google Cloud Platform to analyse the images
+The Google Cloud Platform has many, many services and components. The first step is to doing the training is to enable all the right services and connect them together. 
 
+### Create a google project
 1. [Sign into your google account](https://accounts.google.com/login)
 1. [Go to google cloud platform](https://console.cloud.google.com/home/dashboard)
 1. Select the drop down box next to Google Cloud platform text
@@ -49,12 +57,12 @@ The steps are
  1. <screenshot where to find project-id>
  1. the project id will 
 
-## Set up the cloud storage
+### Set up the cloud storage
 Google stores the cloud data in Cloud Storage Buckets. Each bucket is its own file system.
 
 The following will create a bucket with the name `project id-vcm`
 
-1. go to storage web interface - https://console.cloud.google.com/storage/browser 
+1. Go to storage web interface - https://console.cloud.google.com/storage/browser 
 1. Select Create bucket
 1. Enter the name `project id-vcm`
     * E.g `test-setup-project-240003-vcm`
@@ -62,13 +70,69 @@ The following will create a bucket with the name `project id-vcm`
 1. Select region: US Central 1
 1. Press Create
 
-## Set up the machine learning service
+### Enable the machine learning service
+The machine learning service is what will analyse all the images and produce a predictive model that classify images you submit to it. It is disabled by default, so it needs to be enabled.
 
-## Connect the machine learning service and the cloud storage together
+1. Go to the Cloud APIs dashboard - https://console.cloud.google.com/apis/dashboard
+1. select project <screenshot>
+1. select enable APIs and Services
+1. Enable Cloud AutoML API
+ 1. Enter "Cloud AutoML API" in the search box
+ 1. Select the option presented
+ 1. Select Enable
 
-## Upload the images to the cloud storage
+### Connect the machine learning service and the cloud storage together
+The machine learning service as part of it operation needs to be able to copy and move the images around. So it needs to be given the correct permissions. 
+
+#### Enable the Storage Transfer service
+The storage transfer service enables the machine learning service to transfer the files on the cloud storage to itself
+1. Go to the APIs dashboard https://console.cloud.google.com/apis/dashboard
+1. Enable Storage Transfer API
+ 1. Enter "Storage Transfer API" in the search box
+ 1. Select the option presented
+ 1. Select Enable
+
+#### Add machine learning account as a new member to project and give it the roles/permissions it needs
+1. Go to the Identity and Access Management dashboard - https://console.cloud.google.com/iam-admin/iam
+1. add new member
+ 1. custom-vision@appspot.gserviceaccount.com
+ 1. add roles
+  * ML Engine Admin
+  * Service Usage Admin
+  * Storage Admin
+
+## Set up the training images
+The training images are kept on github. There are three zips files: 
+* Reid Library images
+* Hackett building images
+* Images of other buildings
+
+The outcome of this stage will be all the images on a Google Cloud bucket, and a csv file that lists the full path and label (classification) of the images also on that bucket. 
+
+### Get the images from github
+Download the zip files listed here and extract them into their own directory
+* Reid zip file
+* Hackett zip file
+* Other building zip file
+
+### Create the folders on Google cloud bucket
+1. Go to storage web interface - https://console.cloud.google.com/storage/browser
+1. Select the bucket created earlier
+1. Create a three directories
+    * reid
+    * hackett
+    * other
+
+# Upload the images to the cloud storage
+1. Click on the reid directory
+1. Click on upload
+1. Use the file browser to go where you extracted the reid library images and select them all
+1. Select upload
+1. Wait for the upload to complete. 
+1. Repeat for the hackett and other directories
 
 ## Set up the csv file
+The machine learning service uses a csv file to relate a specific image with the classification of the image, i.e. in this case where it is Reid Libary, Hackett building or another building.  
 
 ## Train the machine learning service
 
