@@ -16,9 +16,9 @@ Congratulations you now have $300 credit to experiment with the Google Cloud Pla
 # During the workshop
 
 ## What trying to achieve in the workshop
-The situation is the digital archive has lots of over 10,000 images of buildings around the campus with no annotations or metadata.
+The situation is the digital archive has lots of over 10,000 images of either the Reid Library or Winthrop Hall with no annotations or metadata.
 
-Instead of paying some poor student to manually classify the images, we will train google cloud platform (GCP) to do it. As well as classifying the building, GCP will also provide an estimate probability the guess is correct. This is helpful in flagging any potential mis-classifications. 
+Instead of getting a team of students to manually classify the images, we will train google cloud platform (GCP) to do it. As well as classifying the building, GCP will also provide an estimate probability the guess is correct. This is helpful in flagging any potential mis-classifications. 
 
 ## How it works
 
