@@ -110,8 +110,8 @@ The outcome of this stage will be all the images on a Google Cloud bucket, and a
 
 ### Get the images from github
 Download the zip files listed here and extract them into their own directory on your computer
-* [https://cloudstor.aarnet.edu.au/plus/apps/files/?dir=/&fileid=188791511#](Reid Library images)
-* [https://cloudstor.aarnet.edu.au/plus/apps/files/?dir=/&fileid=188791511#](Winthrop Hall images)
+* [Reid Library Images](https://cloudstor.aarnet.edu.au/plus/apps/files/?dir=/&fileid=188791511#)
+* [Winthrop Hall images](https://cloudstor.aarnet.edu.au/plus/apps/files/?dir=/&fileid=188791511#)
 
 ### Create the folders on Google cloud bucket
 1. Go to storage web interface - https://console.cloud.google.com/storage/browser
