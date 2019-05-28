@@ -118,8 +118,8 @@ Download the zip files listed here and extract them into their own directory on 
 1. Select the bucket created earlier
 1. Create a three directories
     * reid
-    * hackett
-    * other
+    * winthrop
+ 
 
 ### Upload the images to the cloud storage
 1. Click on the reid directory
@@ -127,12 +127,12 @@ Download the zip files listed here and extract them into their own directory on 
 1. Use the file browser to go where you extracted the reid library images and select them all
 1. Select upload
 1. Wait for the upload to complete. 
-1. Repeat for the hackett and other directories
+1. Repeat for the winthrop directory
 
 ### Set up the csv file
-The machine learning service uses a csv file to relate a specific image with the classification of the image, i.e. in this case where it is Reid Libary, Hackett building or another building.  
+The machine learning service uses a csv file to relate a specific image with the classification of the image, i.e. in this case where it is Reid Libary or Hackett hall.  
 
-The csv has two columns. The first column is the full path to the image, it looks something like `gs:\...`. The second column is the label of the image. In this case it will either be `reid`, `hackett` or `other`. The columns don't have headings.
+The csv has two columns. The first column is the full path to the image, it looks something like `gs:\...`. The second column is the label of the image. In this case it will either be `reid`, `winthrop`. The columns don't have headings.
 
 A [starting csv file](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/buildings.csv) with a file names and labels is provided on github. You just need to replace the text `bucketname` with the real bucket name that you recorded earlier. 
 
