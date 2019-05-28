@@ -169,4 +169,5 @@ Upload the csv file there
 ### See how well it works!
 There some test images of Reid Libary and Winthrop Hall ([1](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/test%20(1).JPG), [2](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/test%20(2).JPG), [3](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/test%20(3).JPG), [4](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/test%20(4).JPG)). Using these or any other images you have you can test to see if it correctly classifies the buildings.
 1. Click on the Predict tab
-1. Upload images under the `Test your model on new images heading` and see what result it gives
+1. Upload images under `Test your model on new images`
+1. The response will be probability the image is reid and probability the image is winthrop.
