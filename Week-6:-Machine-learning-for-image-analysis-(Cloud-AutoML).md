@@ -108,7 +108,7 @@ The training images are kept on github. There are three zips files:
 
 The outcome of this stage will be all the images on a Google Cloud bucket, and a csv file that lists the full path and label (classification) of the images also on that bucket. 
 
-### Get the images from github
+### Get the images from cloudstor
 Download the zip files listed here and extract them into their own directory on your computer
 * [Reid Library Images](https://cloudstor.aarnet.edu.au/plus/apps/files/?dir=/&fileid=188791511#)
 * [Winthrop Hall images](https://cloudstor.aarnet.edu.au/plus/apps/files/?dir=/&fileid=188791511#)
@@ -165,7 +165,7 @@ Upload the csv file there
 1. This will take between 5-10 minutes
 
 ### See how well it works!
-Using some images of Reid, Hackett and other building test to see if it gives the correct result
+There some test images of Reid Libary and Winthrop Hall here. Using these or any other images you have you can test to see if it recognises the buildings.
 
 1. Select the Predict tab
 1. Upload images and see what result it gives
