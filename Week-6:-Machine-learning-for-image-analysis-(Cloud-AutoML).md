@@ -109,10 +109,9 @@ The training images are kept on github. There are three zips files:
 The outcome of this stage will be all the images on a Google Cloud bucket, and a csv file that lists the full path and label (classification) of the images also on that bucket. 
 
 ### Get the images from github
-Download the zip files listed here and extract them into their own directory
-* Reid zip file
-* Hackett zip file
-* Other building zip file
+Download the zip files listed here and extract them into their own directory on your computer
+* [https://cloudstor.aarnet.edu.au/plus/apps/files/?dir=/&fileid=188791511#](Reid Library images)
+* [https://cloudstor.aarnet.edu.au/plus/apps/files/?dir=/&fileid=188791511#](Winthrop Hall images)
 
 ### Create the folders on Google cloud bucket
 1. Go to storage web interface - https://console.cloud.google.com/storage/browser
