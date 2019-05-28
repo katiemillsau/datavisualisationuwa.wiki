@@ -147,6 +147,7 @@ You can also find the bucket name by:
 1. Click on the name of the bucket to take you to the files 
 1. Click `Upload files`
 1. Select `building.csv`
+1. The csv file should be uploaded
 
 ## Train and test the predictive model
 
