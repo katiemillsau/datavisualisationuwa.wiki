@@ -150,9 +150,10 @@ Upload the csv file there
 ### Train the machine learning service
 #### Import the images
 1. Go to the [AutoML vision page](https://cloud.google.com/automl/ui/vision)
-1. Click new dataset
-1. Specify name
-1. Specify the location of the csv file - gs://<bucket path>/building.csv
+1. Click `NEW DATASET`
+1. Specify the dataset's name
+1. Under `Import Images` select the `Select a CSV file on Cloud Storage` option
+Specify the location of the csv file - gs://<bucket path>/building.csv
 1. Click create dataset
 1. This make a take a few minutes at there will be a report of any errors and gallery of the processed images
 
