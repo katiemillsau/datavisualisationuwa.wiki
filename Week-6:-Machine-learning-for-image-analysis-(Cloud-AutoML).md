@@ -134,16 +134,19 @@ The machine learning service uses a csv file to relate a specific image with the
 
 The csv has two columns. The first column is the full path to the image, it looks something like `gs:\...`. The second column is the label of the image. In this case it will either be `reid`, `hackett` or `other`. The columns don't have headings.
 
-A starting csv file with a file names and labels is already set up on github. You just need to replace the text `bucketname` with the real path of the bucket. 
+A [starting csv file](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/buildings.csv) with a file names and labels is provided on github. You just need to replace the text `bucketname` with the real bucket name that you recorded earlier. 
 
-You can find the path of the bucket by: 
-1. Get the bucket address 
-1. Go to overview 
-1. Copy the address in link for gsutil
+You can also find the bucket name by: 
+1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/apis/dashboard)
+1. In the search bar enter `Storage browser`
+1. Copy the name of the bucket from the name column. Nb copy the text only, not the link
 
 ### Upload the csv file
-Go to the storage bucket top level folder
-Upload the csv file there
+1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/apis/dashboard)
+1. In the search bar enter `Storage browser`
+1. Click on the name of the bucket to take you to the files 
+1. Click `Upload files`
+1. Select `building.csv`
 
 ## Train and test the predictive model
 
@@ -152,10 +155,12 @@ Upload the csv file there
 1. Go to the [AutoML vision page](https://cloud.google.com/automl/ui/vision)
 1. Click `NEW DATASET`
 1. Specify the dataset's name
-1. Under `Import Images` select the `Select a CSV file on Cloud Storage` option
-Specify the location of the csv file - gs://<bucket path>/building.csv
-1. Click create dataset
-1. This make a take a few minutes at there will be a report of any errors and gallery of the processed images
+1. Under `Import Images` 
+    1. select the `Select a CSV file on Cloud Storage` option
+    1. Specify the location of the csv file `gs://<bucket name>/building.csv`
+1. Click `CREATE DATASET`
+1. This will take a few minutes. You will get an email when the images are processed
+1. There will be a report of any errors and gallery of the processed images, e.g duplicates, images that can't be processed. 
 
 #### Train the model
 1. Click on the Train tab
