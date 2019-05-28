@@ -165,7 +165,7 @@ Upload the csv file there
 1. This will take between 5-10 minutes
 
 ### See how well it works!
-There some test images of Reid Libary and Winthrop Hall here. Using these or any other images you have you can test to see if it recognises the buildings.
+There some test images of Reid Libary and Winthrop Hall ([1](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/test%20(1).JPG), [2](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/test%20(2).JPG), [3](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/test%20(3).JPG), [4](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/test%20(4).JPG)). Using these or any other images you have you can test to see if it recognises the buildings.
 
 1. Select the Predict tab
 1. Upload images and see what result it gives
