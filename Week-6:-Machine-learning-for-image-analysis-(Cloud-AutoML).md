@@ -149,7 +149,7 @@ Upload the csv file there
 
 ### Train the machine learning service
 #### Import the images
-1. Go to the AutoML vision page - https://cloud.google.com/automl/ui/vision
+1. Go to the [AutoML vision page](https://cloud.google.com/automl/ui/vision)
 1. Click new dataset
 1. Specify name
 1. Specify the location of the csv file - gs://<bucket path>/building.csv
@@ -157,15 +157,16 @@ Upload the csv file there
 1. This make a take a few minutes at there will be a report of any errors and gallery of the processed images
 
 #### Train the model
-1. Click on Train
-1. Select Train model
-    1. Select the cloud hosting
-    1. Make sure free option is selected
-1. Click Train
+1. Click on the Train tab
+1. Click on `START TRAINING` button
+    1. The model name is automatically generated
+    1. Model Type: select cloud-hosted
+    1. Training Budget: ensure `1 node hour (free*)` option is selected
+1. Click `START TRAINING`
 1. This will take between 5-10 minutes
+1. You will get an email to the google account when the image importing is complete.
 
 ### See how well it works!
-There some test images of Reid Libary and Winthrop Hall ([1](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/test%20(1).JPG), [2](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/test%20(2).JPG), [3](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/test%20(3).JPG), [4](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/test%20(4).JPG)). Using these or any other images you have you can test to see if it recognises the buildings.
-
-1. Select the Predict tab
-1. Upload images and see what result it gives
+There some test images of Reid Libary and Winthrop Hall ([1](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/test%20(1).JPG), [2](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/test%20(2).JPG), [3](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/test%20(3).JPG), [4](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/test%20(4).JPG)). Using these or any other images you have you can test to see if it correctly classifies the buildings.
+1. Click on the Predict tab
+1. Upload images under the `Test your model on new images heading` and see what result it gives
