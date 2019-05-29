@@ -2,64 +2,64 @@
 ## Set up your google account on Google Cloud Platform
 
 ### If you don't have a google account create one
-If you don't have a google account go to [[https://accounts.google.com/Login]] and create an account.
+If you don't have a google account go to [Google account page](https://accounts.google.com/Login) and create an account.
 
 ### Set up your Google Cloud Platform
-1. Go to [[https://console.cloud.google.com/home/dashboard]]
-1. Once you are logged in you should see the dashboard
+1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
+1. When you are logged in you should see the dashboard
 1. At the top of the dashboard should be an offer to activate $300 credit 
- * [[https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/wiki_images/free_trial_credits.png]]
-1. Select Activate button
+[[https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/wiki_images/free_trial_credits.png]]
+1. Select the Activate button
 
 Congratulations you now have $300 credit to experiment with the Google Cloud Platform. 
 
 # During the workshop
 
-## What trying to achieve in the workshop
-The situation is the digital archive has lots of over 10,000 images of either the Reid Library or Winthrop Hall with no annotations or metadata.
+## What will be done in the workshop
+The hypothetical situation is the digital archive has lots of over 10,000 images of either the Reid Library or Winthrop Hall with no annotations or metadata.
 
-Instead of getting a team of students to manually classify the images, we will train google cloud platform (GCP) to do it. As well as classifying the building, GCP will also provide an estimate probability the guess is correct. This is helpful in flagging any potential mis-classifications. 
+Instead of getting a person to manually classify the images, we will train the Google Cloud Platform (GCP) to do it. As well as classifying the building, GCP will also provide an estimate probability the guess is correct. This is helpful in flagging any potential mis-classifications. 
 
 ## How it works
 
-Google will start with its existing image recognition system and use the images you provide to train it to recognise the buildings. The model that is created is then used to classify the buildings.
+Google will start with its existing image recognition system and use the images you provide to train it to recognise the buildings. The model that is created is then used to classify our un-annotated photos.
 
 The steps are:
-1. Set up Google Cloud Platform to analyse the images
+1. Set up Google Cloud Platform
     1. [Create a google project](#create-a-google-project)
-    1. [Set up the cloud storage for all the training images to be stored in](#set-up-the-cloud-storage)
-    1. [Enable the machine learning service that process the images](#set-up-the-machine-learning-service)
-    1. [Connect the machine learning service and the cloud storage together](#connect-the-machine-learning-service-and-the-cloud-storage-together)
+    1. [Set up the cloud storage for the training images to be stored in](#set-up-the-cloud-storage)
+    1. [Enable the machine learning service that process the images](#enable-the-machine-learning-service)
+    1. [Add machine learning account as a new member](#add-machine-learning-account-as-a-new-member)
 1. Set up the training images
-    1. [Get the images from github]
-    1. [Create the folders on Google cloud bucket]
-    1. [Upload the images to the cloud storage](#upload-the-images-to-the-cloud-storage)
-    1. [Set up the csv file that specifies the images and their classification](#set-up-the-csv-file)
-    1. [Upload the csv file to the cloud storage]
-1. Train and test the predictive model
-    1. [Train the machine learning service](#train-the-machine-learning-service)
-    1. [Test how well it works!](#see-how-well-it-works)
+    1. [Get the training images](#get-the-training-images-from-cloudstor)
+    1. [Create the folders on Google cloud bucket](#create-the-folders-on-google-cloud-bucket)
+    1. [Upload the images to the cloud bucket](#upload-the-images-to-the-cloud-bucket)
+    1. [Set up the csv file that links the images and their category](#set-up-the-csv-file)
+    1. [Upload the csv file to the cloud storage](#upload-the-csv-file)
+1. Train the predictive model
+    1. [Import the images into the model](#import-the-images-into-the-model)
+    1. [Train the model](#train-the-model)
+1. Try it out
+    1. [See how well it works!](#see-how-well-it-works)
 
-## Set up Google Cloud Platform to analyse the images
+## Set up Google Cloud Platform to analyse images
 The Google Cloud Platform has many, many services and components. The first step is to doing the training is to enable all the right services and connect them together. 
 
 ### Create a google project
 1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
 1. If required login
 1. Select the drop down box next to Google Cloud platform text
- 1. Image
-1. Select New Project
- 1. Image
+[[https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/wiki_images/select_project_dropdown.png]]
+1. Select `NEW PROJECT`
 1. Enter project name
-1. Press Create
-1. Make a copy of the project id, it will be used later
- 1. <screenshot where to find project-id>
+1. Press `CREATE`
+1. The project id is given in the top left box with heading `Project info`. Make a copy of it, it will be used in he next step.
 
 ### Set up the cloud storage
 Google stores the cloud data in Cloud Storage Buckets. Each bucket is its own file system. The following will create a bucket with the name `project id-vcm`
 
 1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
-1. In the search bar enter `Storage`
+1. In the search bar enter "Storage"
 1. Select the `Storage` result
 1. Select `CREATE BUCKET`
 1. Enter the name `project id-vcm`
@@ -68,8 +68,7 @@ Google stores the cloud data in Cloud Storage Buckets. Each bucket is its own fi
 1. Select type `Regional`
 1. Select region `us-central1 (Iowa)`
 1. Press `Create` button
-
-Record the bucket name somewhere, it is used later in the process.
+1. Record the bucket name somewhere, it will be used later in the process.
 
 ### Enable the machine learning service
 The machine learning service is what will analyse all the images and produce a predictive model that classify images you submit to it. It is disabled by default, so it needs to be enabled.
@@ -79,9 +78,12 @@ The machine learning service is what will analyse all the images and produce a p
 1. Select the `Cloud AutoML API` result
 1. Select Enable
 
-### Add machine learning account as a new member to project and give it the roles/permissions it needs
+### Add machine learning account as a new member 
+This step adds the machine learning account as a new member to project and gives it the roles/permissions it needs to do the machine learning.
+
 1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
-1. In the search bar enter `IAM`
+1. In the search bar enter "IAM" 
+    * this an acronym for Identity and Access Management
 1. Select the `IAM & admin` result
 1. Add the custom-vision user to the project
     1. Click the `ADD` button near the IAM heading
@@ -104,14 +106,14 @@ The machine learning service is what will analyse all the images and produce a p
 ## Get training images set up on Google Cloud Platform
 The goal of this stage is to put all the images a csv file that lists the full path and label (classification) of the images into the Google Cloud bucket.
 
-### Get the images from cloudstor
+### Get the training images from cloudstor
 Download the zip files listed here and extract them into their own directory on your computer
 * [Reid Library Images](https://cloudstor.aarnet.edu.au/plus/apps/files/?dir=/&fileid=188791511#)
 * [Winthrop Hall images](https://cloudstor.aarnet.edu.au/plus/apps/files/?dir=/&fileid=188791511#)
 
 ### Create the folders on Google cloud bucket
 1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
-1. In the search bar enter `Storage`
+1. In the search bar enter "Storage"
 1. Select the `Storage` result
 1. Select the bucket you created earlier, it should take you do a view of the files in the bucket
 1. Create the `reid` folder
@@ -120,7 +122,7 @@ Download the zip files listed here and extract them into their own directory on 
     1. Click `CREATE`
 1. Repeat for the `winthrop` folder
 
-### Upload the images to the cloud storage
+### Upload the images to the cloud bucket
 1. Click on the `reid` directory
 1. Click `Upload files`
 1. Use the file browser to go where you extracted the reid library images and select all the images
@@ -129,7 +131,7 @@ Download the zip files listed here and extract them into their own directory on 
 Repeat for the `winthrop` directory
 
 ### Set up the csv file
-The machine learning service uses a csv file to relate a specific image with the classification of the image, i.e. in this case where it is Reid Libary or Hackett hall.  
+The machine learning service uses a csv file to link a specific image with the classification of the image, i.e. in this case where it is Reid Libary or Hackett hall.  
 
 The csv has two columns. The first column is the full path to the image, it looks something like `gs:\...`. The second column is the label of the image. In this case it will either be `reid`, `winthrop`. The columns don't have headings.
 
@@ -137,13 +139,13 @@ A [starting csv file](https://github.com/katiemillsau/datavisualisationuwa/blob/
 
 You can also find the bucket name by: 
 1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
-1. In the search bar enter `Storage`
+1. In the search bar enter "Storage"
 1. Select the `Storage` result
 1. Copy the name of the bucket from the name column. Nb copy the text only, not the link
 
 ### Upload the csv file
 1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
-1. In the search bar enter `Storage`
+1. In the search bar enter "Storage"
 1. Select the `Storage` result
 1. Click on the name of the bucket to take you to the files 
 1. Click `Upload files`
@@ -151,12 +153,10 @@ You can also find the bucket name by:
 1. The csv file should be uploaded
 
 ## Train and test the predictive model
-
-### Train the machine learning service
-#### Import the images
+### Import the images into the model
 1. Go to the [AutoML vision page](https://cloud.google.com/automl/ui/vision)
 1. Click `NEW DATASET`
-1. Specify the dataset's name
+1. Specify the dataset's name - you can use any name you wish here
 1. Under `Import Images` 
     1. select the `Select a CSV file on Cloud Storage` option
     1. Specify the location of the csv file `gs://<bucket name>/building.csv`
