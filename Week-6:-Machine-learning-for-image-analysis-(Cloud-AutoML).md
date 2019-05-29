@@ -31,7 +31,7 @@ The steps are:
     1. [Enable the machine learning service that process the images](#enable-the-machine-learning-service)
     1. [Add machine learning account as a new member](#add-machine-learning-account-as-a-new-member)
 1. Set up the training images
-    1. [Get the training images](#get-the-training-images-from-cloudstor)
+    1. [Get the training images](#get-the-training-images)
     1. [Create the folders on Google cloud bucket](#create-the-folders-on-google-cloud-bucket)
     1. [Upload the images to the cloud bucket](#upload-the-images-to-the-cloud-bucket)
     1. [Set up the csv file that links the images and their category](#set-up-the-csv-file)
@@ -106,8 +106,8 @@ This step adds the machine learning account as a new member to project and gives
 ## Get training images set up on Google Cloud Platform
 The goal of this stage is to put all the images a csv file that lists the full path and label (classification) of the images into the Google Cloud bucket.
 
-### Get the training images from cloudstor
-Download the zip files listed here and extract them into their own directory on your computer
+### Get the training images
+Download the zip files listed here and extract them into their own directory on your computer. The files are stored on Cloudstor.
 * [Reid Library Images](https://cloudstor.aarnet.edu.au/plus/apps/files/?dir=/&fileid=188791511#)
 * [Winthrop Hall images](https://cloudstor.aarnet.edu.au/plus/apps/files/?dir=/&fileid=188791511#)
 
