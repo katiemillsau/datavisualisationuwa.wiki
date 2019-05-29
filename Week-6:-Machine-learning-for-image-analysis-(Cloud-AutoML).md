@@ -44,8 +44,8 @@ The steps are:
 The Google Cloud Platform has many, many services and components. The first step is to doing the training is to enable all the right services and connect them together. 
 
 ### Create a google project
-1. [Sign into your google account](https://accounts.google.com/login)
-1. [Go to google cloud platform](https://console.cloud.google.com/home/dashboard)
+1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
+1. If required login
 1. Select the drop down box next to Google Cloud platform text
  1. Image
 1. Select New Project
@@ -54,59 +54,55 @@ The Google Cloud Platform has many, many services and components. The first step
 1. Press Create
 1. Make a copy of the project id, it will be used later
  1. <screenshot where to find project-id>
- 1. the project id will 
 
 ### Set up the cloud storage
-Google stores the cloud data in Cloud Storage Buckets. Each bucket is its own file system.
+Google stores the cloud data in Cloud Storage Buckets. Each bucket is its own file system. The following will create a bucket with the name `project id-vcm`
 
-The following will create a bucket with the name `project id-vcm`
-
-1. Go to storage web interface - https://console.cloud.google.com/storage/browser 
-1. Select Create bucket
+1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
+1. In the search bar enter `Storage`
+1. Select the `Storage` result
+1. Select `CREATE BUCKET`
 1. Enter the name `project id-vcm`
-    * E.g `test-setup-project-240003-vcm`
-1. Select type Regional
-1. Select region: US Central 1
-1. Press Create
+    1. Your bucket name is your project id with "-vcm" added to the end
+    1. Enter your bucket name into the `Name` field 
+1. Select type `Regional`
+1. Select region `us-central1 (Iowa)`
+1. Press `Create` button
+
+Record the bucket name somewhere, it is used later in the process.
 
 ### Enable the machine learning service
 The machine learning service is what will analyse all the images and produce a predictive model that classify images you submit to it. It is disabled by default, so it needs to be enabled.
 
-1. Go to the Cloud APIs dashboard - https://console.cloud.google.com/apis/dashboard
-1. select project <screenshot>
-1. select enable APIs and Services
-1. Enable Cloud AutoML API
- 1. Enter "Cloud AutoML API" in the search box
- 1. Select the option presented
- 1. Select Enable
+1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
+1. Enter "Cloud AutoML API" in the search box
+1. Select the `Cloud AutoML API` result
+1. Select Enable
 
-### Connect the machine learning service and the cloud storage together
-The machine learning service as part of it operation needs to be able to copy and move the images around. So it needs to be given the correct permissions. 
+### Add machine learning account as a new member to project and give it the roles/permissions it needs
+1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
+1. In the search bar enter `IAM`
+1. Select the `IAM & admin` result
+1. Add the custom-vision user to the project
+    1. Click the `ADD` button near the IAM heading
+    1. Enter `custom-vision@appspot.gserviceaccount.com` into the new members text box
+    1. Add ML Engine Admin role
+        1. Click `Select a role`
+        1. In the left column select `Machine Learning E...`
+        1. In the right column select `ML Engine Admin`
+    1. Add Service Usage Admin role
+        1. Click `ADD ANOTHER ROLE` 
+        1. Click `Select a role`
+        1. In the left column select `Service Usage`
+        1. In the right column select `Service Usage Admin`
+    1. Add Storage Admin role
+        1. Click `ADD ANOTHER ROLE` 
+        1. Click `Select a role`
+        1. In the left column select `Storage`
+        1. In the right column select `Storage Admin`
 
-#### Enable the Storage Transfer service
-The storage transfer service enables the machine learning service to transfer the files on the cloud storage to itself
-1. Go to the APIs dashboard https://console.cloud.google.com/apis/dashboard
-1. Enable Storage Transfer API
- 1. Enter "Storage Transfer API" in the search box
- 1. Select the option presented
- 1. Select Enable
-
-#### Add machine learning account as a new member to project and give it the roles/permissions it needs
-1. Go to the Identity and Access Management dashboard - https://console.cloud.google.com/iam-admin/iam
-1. add new member
- 1. custom-vision@appspot.gserviceaccount.com
- 1. add roles
-  * ML Engine Admin
-  * Service Usage Admin
-  * Storage Admin
-
-## Set up the training images
-The training images are kept on github. There are three zips files: 
-* Reid Library images
-* Hackett building images
-* Images of other buildings
-
-The outcome of this stage will be all the images on a Google Cloud bucket, and a csv file that lists the full path and label (classification) of the images also on that bucket. 
+## Get training images set up on Google Cloud Platform
+The goal of this stage is to put all the images a csv file that lists the full path and label (classification) of the images into the Google Cloud bucket.
 
 ### Get the images from cloudstor
 Download the zip files listed here and extract them into their own directory on your computer
@@ -114,20 +110,23 @@ Download the zip files listed here and extract them into their own directory on 
 * [Winthrop Hall images](https://cloudstor.aarnet.edu.au/plus/apps/files/?dir=/&fileid=188791511#)
 
 ### Create the folders on Google cloud bucket
-1. Go to storage web interface - https://console.cloud.google.com/storage/browser
-1. Select the bucket created earlier
-1. Create a three directories
-    * reid
-    * winthrop
- 
+1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
+1. In the search bar enter `Storage`
+1. Select the `Storage` result
+1. Select the bucket you created earlier, it should take you do a view of the files in the bucket
+1. Create the `reid` folder
+    1. Click `Create folder`
+    1. Enter 'reid' in the folder name dialogue
+    1. Click `CREATE`
+1. Repeat for the `winthrop` folder
 
 ### Upload the images to the cloud storage
-1. Click on the reid directory
-1. Click on upload
-1. Use the file browser to go where you extracted the reid library images and select them all
-1. Select upload
-1. Wait for the upload to complete. 
-1. Repeat for the winthrop directory
+1. Click on the `reid` directory
+1. Click `Upload files`
+1. Use the file browser to go where you extracted the reid library images and select all the images
+1. A progress dialogue will appear showing the upload progress
+
+Repeat for the `winthrop` directory
 
 ### Set up the csv file
 The machine learning service uses a csv file to relate a specific image with the classification of the image, i.e. in this case where it is Reid Libary or Hackett hall.  
@@ -137,16 +136,18 @@ The csv has two columns. The first column is the full path to the image, it look
 A [starting csv file](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/buildings.csv) with a file names and labels is provided on github. You just need to replace the text `bucketname` with the real bucket name that you recorded earlier. 
 
 You can also find the bucket name by: 
-1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/apis/dashboard)
-1. In the search bar enter `Storage browser`
+1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
+1. In the search bar enter `Storage`
+1. Select the `Storage` result
 1. Copy the name of the bucket from the name column. Nb copy the text only, not the link
 
 ### Upload the csv file
-1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/apis/dashboard)
-1. In the search bar enter `Storage browser`
+1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
+1. In the search bar enter `Storage`
+1. Select the `Storage` result
 1. Click on the name of the bucket to take you to the files 
 1. Click `Upload files`
-1. Select `building.csv`
+1. In the file explore select `building.csv`
 1. The csv file should be uploaded
 
 ## Train and test the predictive model
