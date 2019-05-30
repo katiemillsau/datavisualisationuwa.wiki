@@ -109,8 +109,8 @@ The goal of this stage is to put all the images a csv file that lists the full p
 
 ### Get the training images
 Download the zip files listed here and extract them into their own directory on your computer. The files are stored on Cloudstor.
-* [Reid Library Images](https://cloudstor.aarnet.edu.au/plus/apps/files/?dir=/&fileid=188791511#)
-* [Winthrop Hall images](https://cloudstor.aarnet.edu.au/plus/apps/files/?dir=/&fileid=188791511#)
+* [Reid Library Images](https://cloudstor.aarnet.edu.au/plus/s/bNNZj2cg9pyNpm9)
+* [Winthrop Hall images](https://cloudstor.aarnet.edu.au/plus/s/bUNwe0qyzWUYMv4)
 
 ### Create the folders on Google cloud bucket
 1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
