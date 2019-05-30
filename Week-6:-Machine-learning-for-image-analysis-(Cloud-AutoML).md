@@ -21,8 +21,9 @@ The hypothetical situation is the digital archive has lots of over 10,000 images
 Instead of getting a person to manually classify the images, we will train the Google Cloud Platform (GCP) to do it. As well as classifying the building, GCP will also provide an estimate probability the guess is correct. This is helpful in flagging any potential mis-classifications. 
 
 ## How it works
+We will use approximately 100 images of Reid Library and Winthrop Hall to train a image recognition model. That model with then import un-annotated images and classify if it is Reid or Winthrop. 
 
-Google will start with its existing image recognition system and use the images you provide to train it to recognise the buildings. The model that is created is then used to classify our un-annotated photos.
+Behind the scenes Google will start with its existing image recognition system and use the images you provide to refine their model so it can recognise the specific buildings. The refined model is specific to your project and isn't included into the general Google model.
 
 The steps are:
 1. Set up Google Cloud Platform
