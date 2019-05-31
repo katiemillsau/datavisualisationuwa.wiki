@@ -37,7 +37,8 @@ To see the labels the standard image recognition system would give an image
 1. Upload the image of Winthrop Hall
 1. Click the `Labels` tab.
 [[https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/wiki_images/standard_vision_api.png]]
-1. The text on the right side column are the labels given to that image. The following steps will train the system so it can recognise the Reid Library and Winthrop Hall. 
+1. The text on the right side column are the labels given to that image. 
+1. The rest of the tutorial will train the system so it is able to recognise the Reid Library and Winthrop Hall. 
 
 ## Steps
 The steps are:
