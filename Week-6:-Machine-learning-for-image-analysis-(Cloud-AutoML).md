@@ -23,7 +23,17 @@ Instead of getting a person to manually classify the images, we will train the G
 ## How it works
 We will use approximately 100 images of Reid Library and Winthrop Hall to train a image recognition model. That model with then import un-annotated images and classify if it is Reid or Winthrop. 
 
-Behind the scenes Google will start with its existing image recognition system and use the images you provide to refine their model so it can recognise the specific buildings. The refined model is specific to your project and isn't included into the general Google model.
+Behind the scenes Google will start with its standard image recognition system and use the images you provide to refine their model so it can recognise the specific buildings. The refined model is specific to your project and isn't included into the general Google model.
+
+To see the labels the standard image recognition system would give an image 
+1. Download an image of the Winthrop Hall from here
+1. Go to [Google Vision API](https://cloud.google.com/vision/)
+1. Scroll down the page to `Try the API`
+1. Click on the box that says `Drag image file here or Browse from your computer`
+1. Upload the image of Winthrop Hall
+1. Click the `Labels` tab.
+[[https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/wiki_images/standard_vision_api.png]]
+1. The text on the right side column are the labels given to that image. The follow steps will train the system to recognise the Reid Library and Winthrop Hall. 
 
 The steps are:
 1. Set up Google Cloud Platform
