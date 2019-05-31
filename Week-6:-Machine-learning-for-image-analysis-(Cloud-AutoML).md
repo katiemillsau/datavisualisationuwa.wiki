@@ -108,7 +108,7 @@ This step adds the machine learning account as a new member to project and gives
 The goal of this stage is to put all the images a csv file that lists the full path and label (classification) of the images into the Google Cloud bucket.
 
 ### Get the training images
-Download the zip files listed here and extract them into their own directory on your computer. The files are stored on Cloudstor.
+Download the zip files listed here and extract them into their own directory on your computer. 
 * [Reid Library Images](https://cloudstor.aarnet.edu.au/plus/s/bNNZj2cg9pyNpm9)
 * [Winthrop Hall images](https://cloudstor.aarnet.edu.au/plus/s/bUNwe0qyzWUYMv4)
 
