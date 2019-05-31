@@ -1,3 +1,6 @@
+## Browser choice
+It is recommended you use Chrome for this tutorial.
+
 # Before the workshop
 ## Set up your google account on Google Cloud Platform
 
@@ -10,6 +13,7 @@ If you don't have a google account go to [Google account page](https://accounts.
 1. At the top of the dashboard should be an offer to activate $300 credit 
 [[https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/wiki_images/free_trial_credits.png]]
 1. Select the Activate button
+    * N.b. When you activate the free credit Google will ask for a credit card number. They don't charge anything to the card as part of the activation and they commit they will not to charge you without prior notification and consent
 
 Congratulations you now have $300 credit to experiment with the Google Cloud Platform. 
 
@@ -35,6 +39,7 @@ To see the labels the standard image recognition system would give an image
 [[https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/wiki_images/standard_vision_api.png]]
 1. The text on the right side column are the labels given to that image. The following steps will train the system so it can recognise the Reid Library and Winthrop Hall. 
 
+## Steps
 The steps are:
 1. Set up Google Cloud Platform
     1. [Create a google project](#create-a-google-project)
