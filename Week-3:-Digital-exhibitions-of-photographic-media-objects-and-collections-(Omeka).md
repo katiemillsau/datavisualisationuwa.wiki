@@ -17,7 +17,7 @@ Omeka provides open-source web publishing platforms for sharing digital collecti
 ![Australian flowering plants](https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/ausfloweringplants2.PNG)
 
 1. Download the UWA campus data set.
-2. Login to [Omeka](https://www.omeka.net/) and Add a Site. Note that you cannot change your site 
+2. Login to [Omeka](https://www.omeka.net/) and Add a Site. Note that you cannot change your site name once it has been created.
 3. Select Manage Site.
 3. Add the photographs as Items by filling out the Dublin Core metadata, choosing item type metadata, adding the file, and adding tags. 
 4. You might like to create separate collections for the Reid Library and Winthrop Hall.
