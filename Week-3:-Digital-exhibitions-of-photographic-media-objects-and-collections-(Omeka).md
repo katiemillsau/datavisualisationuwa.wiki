@@ -25,7 +25,7 @@ Visit some examples of Omeka sites:
 1. Download the [UWA campus data set](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%203%20files/UWA%20campus%20dataset/UWA%20campus%20dataset.zip).
 2. Login to [Omeka](https://www.omeka.net/) and Add a Site. Note that you cannot change your site name once it has been created.
 3. Select Manage Site.
-3. Add the photographs as Items by filling out the Dublin Core metadata, choosing item type metadata, adding the file, and adding tags. 
+3. Add each of the photographs in the UWA campus data set as Items by filling out the Dublin Core metadata, choosing item type metadata, adding the file, and adding tags. 
 4. You might like to create separate collections for the Reid Library and Winthrop Hall.
 5. Now, go to Plugins and install the Exhibits Builder.
 6. Create an Exhibit on the UWA campus. 
