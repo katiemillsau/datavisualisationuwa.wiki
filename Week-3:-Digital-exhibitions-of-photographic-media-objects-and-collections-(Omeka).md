@@ -36,11 +36,11 @@ This time we are going to upload multiple items to our site.
 
 1. Make a new 'UWA Open Day' Collection 
 2. Go to Plugins and install the CSV Import plugin.
-3. Prepare your CSV file with the following headings and information about the [UWA Open Day training dataset](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%203%20files/UWA%20Open%20Day%20training%20data%20set.csv):
+3. Prepare your CSV file with the following headings using information from the [UWA Open Day training dataset](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%203%20files/UWA%20Open%20Day%20training%20data%20set.csv):
 
 | __File__ | __Title__ | __Subject__ | __Description__ | __Creator__ | __Source__ | __Publisher__ | __Date__ |
 |-------------|------------|------------|------------|------------|------------|------------|------------|
 | https://raw.githubusercontent.com/katiemillsau/datavisualisationuwa/master/Week%203%20files/Open%20Day%202014%20commuter%20tram%20outside%20the%20Reid%20Library.JPG        | Commuter tram outside Reid Library     | UWA Open Day     | Commuter tram parked outside Reid Library on Open Day 2014     | UWA     | Library photographs    | UWA     | 2014     |
 
-4. Upload CSV File and set the other item settings (including selecting a Collection) before uploading. Please note that you can only upload items with the same Item Type (ie, still image) in bulk.
+4. Upload CSV File and set the other item settings (including selecting your UWA Open Day Collection) before uploading. Please note that you can only upload items with the same Item Type (ie, still image) in bulk.
 5. Map the columns to the elements by matching the Example from CSV File column with the relevant Map to Element column. Check 'Files' against the column in your CSV file that contains the link to the image.
