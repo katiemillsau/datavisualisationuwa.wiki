@@ -35,3 +35,6 @@ This time we are going to upload multiple items to our site.
 |-------------|------------|------------|------------|------------|------------|------------|
 | 1        | Madras     | 13.083333     | 80.266667     | 80.266667     | 80.266667     | 80.266667     |
 | 2        | Whampoa | 23.099167     | 113.376722     | 80.266667     | 80.266667     | 80.266667     |
+
+3. Upload CSV File and set the other item settings before uploading. Leave Automap Columns to Elements unchecked.
+4. Map the columns to the elements.
