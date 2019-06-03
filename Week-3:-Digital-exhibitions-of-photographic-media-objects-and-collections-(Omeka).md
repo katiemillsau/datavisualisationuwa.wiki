@@ -28,7 +28,7 @@ Visit some examples of Omeka sites:
 3. Add each of the photographs in the UWA campus data set as Items by filling out the Dublin Core metadata, choosing item type metadata, adding the file, and adding tags. 
 4. You might like to create separate collections for the Reid Library and Winthrop Hall.
 5. Now, go to Plugins and install the Exhibits Builder.
-6. Create an Exhibit on the UWA campus. 
+6. Create an Exhibit on the UWA campus. Experiment with different Themes and cover images.
 
 ### Training example 2:
 
