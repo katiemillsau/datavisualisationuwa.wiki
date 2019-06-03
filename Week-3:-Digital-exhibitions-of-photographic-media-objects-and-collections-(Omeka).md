@@ -29,7 +29,7 @@ Omeka provides open-source web publishing platforms for sharing digital collecti
 This time we are going to upload multiple items to our site.
 
 1. Go to Plugins and install the CSV Import plugin.
-2. Prepare your CSV file with the following headings:
+2. Prepare your CSV file with the following headings and information about the UWA Open Day training dataset:
 
 | __Title__ | __Subject__ | __Description__ | __Creator__ | __Source__ | __Publisher__ | __Date__ |
 |-------------|------------|------------|------------|------------|------------|------------|
