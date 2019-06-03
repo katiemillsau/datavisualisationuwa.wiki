@@ -11,6 +11,12 @@ Omeka provides open-source web publishing platforms for sharing digital collecti
 
 # During the workshop
 
+Visit some examples of Omeka sites:
+
+* http://oralhistories.arts.uwa.edu.au/
+* https://exhibit.utas.edu.au/s/olive-pink/page/welcome
+* http://www.livingpeacemuseum.org.au/omeka/exhibits
+
 ### Training example 1: Creating a digital exhibition of illustrations of Australian flowering plants from volumes held in the Special Collections.
 
 
