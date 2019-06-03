@@ -17,12 +17,12 @@ Visit some examples of Omeka sites:
 * https://exhibit.utas.edu.au/s/olive-pink/page/welcome
 * http://www.livingpeacemuseum.org.au/omeka/exhibits
 
-### Training example 1: Creating a digital exhibition of illustrations of Australian flowering plants from volumes held in the Special Collections.
+### Training example 1: Creating a digital exhibition of buildings on the UWA campus using photos from UWA Archives.
 
 
 ![Australian flowering plants](https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/ausfloweringplants2.PNG)
 
-1. Download the UWA campus data set.
+1. Download the [UWA campus data set](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%203%20files/UWA%20campus%20dataset/UWA%20campus%20dataset.zip).
 2. Login to [Omeka](https://www.omeka.net/) and Add a Site. Note that you cannot change your site name once it has been created.
 3. Select Manage Site.
 3. Add the photographs as Items by filling out the Dublin Core metadata, choosing item type metadata, adding the file, and adding tags. 
