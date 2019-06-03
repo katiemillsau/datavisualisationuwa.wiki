@@ -32,5 +32,6 @@ This time we are going to upload multiple items to our site.
 2. Prepare your CSV file with the following headings:
 
 | __Title__ | __Subject__ | __Description__ | __Creator__ | __Source__ | __Publisher__ | __Date__ |
+|-------------|------------|------------|------------|------------|------------|------------|
 | 1        | Madras     | 13.083333     | 80.266667     | 80.266667     | 80.266667     | 80.266667     |
 | 2        | Whampoa | 23.099167     | 113.376722     | 80.266667     | 80.266667     | 80.266667     |
