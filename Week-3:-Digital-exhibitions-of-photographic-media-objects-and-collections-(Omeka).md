@@ -20,7 +20,7 @@ Visit some examples of Omeka sites:
 ### Training example 1: Creating a digital exhibition of buildings on the UWA campus using photos from UWA Archives.
 
 
-![Australian flowering plants](https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/ausfloweringplants2.PNG)
+![Australian flowering plants](https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/UWA%20campus%20example.PNG)
 
 1. Download the [UWA campus data set](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%203%20files/UWA%20campus%20dataset/UWA%20campus%20dataset.zip).
 2. Login to [Omeka](https://www.omeka.net/) and Add a Site. Note that you cannot change your site name once it has been created.
