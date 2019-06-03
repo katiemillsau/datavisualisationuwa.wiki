@@ -6,7 +6,7 @@ Welcome to the datavisualisationuwa wiki!
 
 [Week 3: Digital exhibitions of photographic and media objects and collections (Omeka)](https://github.com/katiemillsau/datavisualisationuwa/wiki/Week-3:-Digital-exhibitions-of-photographic-media-objects-and-collections-(Omeka))
 
-[Week 4: Introduction to network analysis and visualisation (nodegoat)](https://github.com/katiemillsau/datavisualisationuwa/wiki/Week-4:-Digital-exhibitions-of-photographic-and-media-objects-and-collections-(Omeka))
+[Week 4: Introduction to network analysis and visualisation (nodegoat)](https://github.com/katiemillsau/datavisualisationuwa/wiki/Week-4:-Network-analysis-and-network-visualisation-(nodegoat))
 
 [Week 5: Interactive visualisation and analysis of large datasets (Tableau)](https://github.com/katiemillsau/datavisualisationuwa/wiki/Week-5:-Interactive-visualisation-and-analysis-of-large-datasets-(Tableau))
 
