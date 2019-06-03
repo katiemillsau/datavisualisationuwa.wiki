@@ -31,10 +31,10 @@ This time we are going to upload multiple items to our site.
 1. Go to Plugins and install the CSV Import plugin.
 2. Prepare your CSV file with the following headings and information about the UWA Open Day training dataset:
 
-| __Title__ | __Subject__ | __Description__ | __Creator__ | __Source__ | __Publisher__ | __Date__ |
-|-------------|------------|------------|------------|------------|------------|------------|
-| 1        | Madras     | 13.083333     | 80.266667     | 80.266667     | 80.266667     | 80.266667     |
-| 2        | Whampoa | 23.099167     | 113.376722     | 80.266667     | 80.266667     | 80.266667     |
+| __File__ | __Title__ | __Subject__ | __Description__ | __Creator__ | __Source__ | __Publisher__ | __Date__ |
+|-------------|------------|------------|------------|------------|------------|------------|------------|
+| https://raw.githubusercontent.com/katiemillsau/datavisualisationuwa/master/Week%203%20files/Open%20Day%202014%20commuter%20tram%20outside%20the%20Reid%20Library.JPG        | Commuter tram outside Reid Library     | UWA Open Day     | Commuter tram parked outside Reid Library on Open Day 2014     | UWA     | Library photographs    | UWA     | 2014     |
+| 2        | Whampoa | 23.099167     | 113.376722     | 80.266667     | 80.266667     | 80.266667     | 80.266667     |
 
 3. Upload CSV File and set the other item settings before uploading. Leave Automap Columns to Elements unchecked.
 4. Map the columns to the elements.
