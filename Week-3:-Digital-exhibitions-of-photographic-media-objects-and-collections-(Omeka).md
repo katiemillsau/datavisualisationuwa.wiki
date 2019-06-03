@@ -26,7 +26,7 @@ Visit some examples of Omeka sites:
 2. Login to [Omeka](https://www.omeka.net/) and Add a Site. Note that you cannot change your site name once it has been created.
 3. Select Manage Site.
 3. Add each of the photographs in the UWA campus data set as Items by filling out the Dublin Core metadata, choosing item type metadata, adding the file, and adding tags. 
-4. You might like to create separate collections for the Reid Library and Winthrop Hall.
+4. You might like to create separate collections for the Reid Library and Winthrop Hall by selecting 'Add a Collection'.
 5. Now, go to Plugins and install the Exhibits Builder.
 6. Create an Exhibit on the UWA campus. Experiment with different Themes and cover images.
 
@@ -41,7 +41,6 @@ This time we are going to upload multiple items to our site.
 | __File__ | __Title__ | __Subject__ | __Description__ | __Creator__ | __Source__ | __Publisher__ | __Date__ |
 |-------------|------------|------------|------------|------------|------------|------------|------------|
 | https://raw.githubusercontent.com/katiemillsau/datavisualisationuwa/master/Week%203%20files/Open%20Day%202014%20commuter%20tram%20outside%20the%20Reid%20Library.JPG        | Commuter tram outside Reid Library     | UWA Open Day     | Commuter tram parked outside Reid Library on Open Day 2014     | UWA     | Library photographs    | UWA     | 2014     |
-| 2        | Whampoa | 23.099167     | 113.376722     | UWA     | TRIM     | UWA     | 80.266667     |
 
 4. Upload CSV File and set the other item settings (including selecting a Collection) before uploading. Please note that you can only upload items with the same Item Type (ie, still image) in bulk.
 5. Map the columns to the elements by matching the Example from CSV File column with the relevant Map to Element column. Check 'Files' against the column in your CSV file that contains the link to the image.
