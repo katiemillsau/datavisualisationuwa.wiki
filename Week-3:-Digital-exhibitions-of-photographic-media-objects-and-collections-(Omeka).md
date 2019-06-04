@@ -36,7 +36,7 @@ This time we are going to upload multiple items to our site.
 
 1. Make a new 'UWA Open Day' Collection 
 2. Go to Plugins and install the CSV Import plugin.
-3. Prepare your CSV file with the following headings using information from the [UWA Open Day training dataset](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%203%20files/UWA%20Open%20Day%20training%20data%20set.csv):
+3. Prepare your CSV file with the following headings using information from the [UWA Open Day training dataset](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%203%20files/UWA%20Open%20Day%20training%20data%20set.xlsx):
 
 | __File__ | __Title__ | __Subject__ | __Description__ | __Creator__ | __Source__ | __Publisher__ | __Date__ |
 |-------------|------------|------------|------------|------------|------------|------------|------------|
