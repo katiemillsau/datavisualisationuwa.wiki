@@ -98,10 +98,10 @@ Google provides a cloud based command line interface called Cloudshell. It in in
 1. Open the Cloudshell terminal
     1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
     1. Check the correct project is selected
-    1. Click on the CloudShell icon [[image]]
-    1. A command line terminal should appear at the bottom third of the window [[image]]
+    1. Click on the CloudShell icon [[https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%208%20files/wiki_images/start_cloudshell.png]]
+    1. A command line terminal should appear at the bottom third of the window [[https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%208%20files/wiki_images/cloudshell_terminal.png]]
 1. In the terminal upload the python script
-    1. Click the three vertical dots in the CloudShell menu bar [[image]]
+    1. Click the three vertical dots in the CloudShell menu bar [[https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%208%20files/wiki_images/cloudshell_upload_file.png]]    
     1. Select `Upload file`
     1. Use the file browser to select the python script
     1. A progress dialogue will appear showing the upload progress
@@ -112,7 +112,7 @@ Once everything is set up the conversion of the audio to text is a couple of sim
 N.b. To paste text into the Cloudshell you can use the Shift+Ctrl+v key combination.
 
 1. Get your cloud bucket name and replce `bucket-name` in the command below
-    1. `gcloud ml speech recognize 'gs://bucket-name/audiofile.flac --language-code='en-AU' > interview.json`
+    1. `gcloud ml speech recognize gs://bucket-name/audiofile.flac --language-code='en-AU' > interview.json`
 1. In the Cloudshell terminal paste the command and press enter
 1. It can take a little time, what for it to finish
 
