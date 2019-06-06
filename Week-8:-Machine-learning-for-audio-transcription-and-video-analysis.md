@@ -26,6 +26,9 @@ We will work through two useful tools provided by Google. The first is a speech 
 
 Both of these tools are provided as an API. In this tutorial we will use a command line interface, this has the advantage of being very flexible and requiring very little preparation. The API can be used in other ways but that is outside the scope of this tutorial.
 
+* [Speech to text](#speech-to-text)
+* [Video processing](#video-processing)
+
 ## Speech to text
 
 An audio file will be distributed in the workshop of a interview. If that is not available you can use any audio of people speaking.
@@ -155,7 +158,7 @@ The Cloud Video Intelligence API is what will analyse the video. It is disabled 
 1. Select Enable
 
 ### Upload the video file
-1. Download the video to your computer from [here](link)
+1. Download the [video file](https://cloudstor.aarnet.edu.au/plus/s/DYRskirwcRdvrk1) to your computer
 1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
 1. In the search bar enter "Storage"
 1. Select the `Storage` result
