@@ -18,11 +18,12 @@ nodegoat is a web-based data management, network analysis & visualisation enviro
 
 <img src="https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/exclamationmark.png" width="18" height="18">     If you're planning to use nodegoat during the workshop, make sure you [Request an Account](https://nodegoat.net/requestaccount) at least 48 hours in advance.
 
-### Gephi
-Gephi is an open-source network analysis and visualization software. Whilst largely used in the digital humanities, it is used a range of disciplines such as biology, genomics, etc.
-
-[Gephi Quick Start Tutorial](https://youtu.be/371n3Ye9vVo) (13 mins)
-
 # During the workshop
+1. Login to nodegoat.
+2. Create a project by selecting the Management tab and 'Add Project'.
+3. Give your project a name and select 'City' before selecting 'Save Project'.
+4. Now, select the Design tab.
+5. We are going to create a dataset of ships so we will need to create the Type 'Ships'. Select 'Add Type'. 
+6. Name your Type 'Ships' and then select the Objects tab. Add some Name fields. For the ships, I would suggest 'Name', 'Principal Managing Owner', 'Built by' and 'Launch date'. Set all of the object descriptions to String.
+7. Now, select the Subobject tab. Add three subobjects. Your subobjects should be 'Launch date', 'Port visited' and 'Last listed'. Mark 'Launch date' and 'Last listed' as 'Unique' and 'Date'. 'Port visited' should not be 'Unique', but select 'Date'.
 
-Coming soon.
