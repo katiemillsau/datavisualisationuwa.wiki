@@ -1,0 +1,212 @@
+## Browser choice
+It is recommended you use Chrome for this tutorial.
+
+# Before the workshop
+If you have already done the [Week 6 workshop on Cloud AutoML](https://github.com/katiemillsau/datavisualisationuwa/wiki/Week-6:-Machine-learning-for-image-analysis-(Cloud-AutoML)) you are already set up and don't need to do this again.
+
+## Set up your google account on Google Cloud Platform
+
+### If you don't have a google account create one
+If you don't have a google account go to [Google account page](https://accounts.google.com/Login) and create an account.
+
+### Set up your Google Cloud Platform
+1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
+1. When you are logged in you should see the dashboard
+1. At the top of the dashboard should be an offer to activate $300 credit 
+[[https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/wiki_images/free_trial_credits.png]]
+1. Select the Activate button
+    * N.b. When you activate the free credit Google will ask for a credit card number. They don't charge anything to the card as part of the activation and they commit they will not to charge you without prior notification and consent
+
+Congratulations you now have $300 credit to experiment with the Google Cloud Platform. 
+
+# During the workshop
+
+## What will be done in the workshop
+We will work through two useful tools provided by Google. The first is a speech to text converter that is able to transcribe long audio tracks. The second is a video analysis tool that can identify objects and shots. 
+
+Both of these tools are provided as an API. In this tutorial we will use a command line interface, this has the advantage of being very flexible and requiring very little preparation. The API can be used in other ways but that is outside the scope of this tutorial.
+
+## Speech to text
+
+An audio file will be distributed in the workshop of a interview. If that is not available you can use any audio of people speaking.
+
+1. Prepare
+    1. [Create the project](#create-a-google-project)
+    1. [Set up the cloud storage](#set-up-the-cloud-storage)
+    1. [Enable the speech to text API](#enable-the-speech-to-text-API)
+1. Upload the content to the cloud
+    1. [Upload the audio file](#upload-the-audio-file)
+    1. [Upload the python conversion script to convert from json](#upload-the-python-conversion-script)
+1. Run the analysis
+    1. [Run the speech to text conversion](#run-the-speech-to-text-conversion)
+    1. [Convert the json output through the python script](#convert-the-json-output)
+    1. [Download and review the transcript](#download-and-review-the-transcript)
+
+
+### Create a google project
+1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
+1. If required login
+1. Select the drop down box next to Google Cloud platform text
+[[https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/wiki_images/select_project_dropdown.png]]
+1. Select `NEW PROJECT`
+1. Enter project name
+1. Press `CREATE`
+1. The project id is given in the top left box with heading `Project info`. Make a copy of it, it will be used in he next step.
+
+### Set up the cloud storage
+Google stores the cloud data in Cloud Storage Buckets. Each bucket is its own file system. The following will create a bucket with the name `project-id`
+
+1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
+1. Check the correct project is selected
+1. In the search bar enter "Storage"
+1. Select the `Storage` result
+1. Select `CREATE BUCKET`
+1. Enter the name `project id`
+    1. Your bucket name is your project id
+    1. Enter your bucket name into the `Name` field 
+1. Select type `Regional`
+1. Select region `us-central1 (Iowa)`
+1. Press `Create` button
+1. Record the bucket name somewhere, it will be used later in the process.
+
+### Enable the speech to text API
+The Speech-to-Text API is what will analyse the audio can convert it to text. It is disabled by default, so it needs to be enabled.
+
+1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
+1. Enter "Speech" in the search box
+1. Select the `Cloud Speech-to-Text API` result
+1. Select Enable
+
+### Upload the audio file
+1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
+1. In the search bar enter "Storage"
+1. Select the `Storage` result
+1. Select the bucket you created earlier, it should take you do a view of the files in the bucket
+1. Click `Upload files`
+1. Use the file browser to select the audio file
+1. A progress dialogue will appear showing the upload progress
+
+### Upload the python conversion script
+The output from the speech to text is in json. It contains all the results but it is not in transcript form. The python script converts the json to transcript form. 
+
+Google provides a cloud based command line interface called Cloudshell. It in in Cloudshell that you will type in the commands to analyse the audio. The python script will be uploaded into Cloudshell so it can run in it later in the workshop. 
+
+1. Download the python script from [cloudstor](link)
+1. Open the Cloudshell terminal
+    1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
+    1. Check the correct project is selected
+    1. Click on the CloudShell icon [[image]]
+    1. A command line terminal should appear at the bottom third of the window [[image]]
+1. In the terminal upload the python script
+    1. Click the three vertical dots in the CloudShell menu bar [[image]]
+    1. Select `Upload file`
+    1. Use the file browser to select the python script
+    1. A progress dialogue will appear showing the upload progress
+
+### Run the speech to text conversion
+Once everything is set up the conversion of the audio to text is a couple of simple commands. 
+
+N.b. To paste text into the Cloudshell you can use the Shift+Ctrl+v key combination.
+
+1. Get your cloud bucket name and replce `bucket-name` in the command below
+    1. `gcloud ml speech recognize 'gs://bucket-name/audiofile.flac --language-code='en-AU' > interview.json`
+1. In the Cloudshell terminal paste the command and press enter
+1. It can take a little time, what for it to finish
+
+### Convert the json output
+The output from the speech to text conversion is now stored in `interview.json`. You can have a look at it with the command `less interview.json`. All the information is there, just not in a convenient form. 
+
+The python script you uploaded earlier will clean it up. 
+
+1. Paste the following command into Cloudshell and press enter
+    * `python3 pythonscript.py interview.json > interview.txt`
+
+The transcript of the interview is now in the file `interview.txt`.
+
+### Download and review the transcript
+You can now download the transcript to your computer. 
+
+1. Paste the following command into Cloudshell and press enter
+    * `cloudshell dl interview.txt`
+1. Use the file explorer to save the file on your computer
+1. You can now read through the transcript like you would any other file.
+
+
+## Video analysis
+We will use the same project and cloud bucket as used in the speech to text analysis, this makes preparation simpler.
+
+1. Prepare
+    1. [Enable the video intelligence API](#enable-the-video-intelligence-api)
+1. Upload the content to the cloud
+    1. [Upload the video file](#upload-the-audio-file)
+    1. [Upload the python conversion script to convert from json](#upload-the-python-conversion-script)
+1. Run the analysis
+    1. [Run the video analysis](#run-the-speech-to-text-conversion)
+    1. [Convert the json output through the python script](#convert-the-json-output)
+    1. [Download and review the transcript](#download-and-review-the-transcript)
+
+
+### Enable the video intelligence API
+The Cloud Video Intelligence API is what will analyse the video. It is disabled by default, so it needs to be enabled.
+
+1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
+1. Enter "Video" in the search box
+1. Select the `Cloud Video Intelligence API` result
+1. Select Enable
+
+### Upload the video file
+1. Download the video to your computer from [here](link)
+1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
+1. In the search bar enter "Storage"
+1. Select the `Storage` result
+1. Select the bucket you created earlier, it should take you do a view of the files in the bucket
+1. Click `Upload files`
+1. Use the file browser to select the audio file
+1. A progress dialogue will appear showing the upload progress
+
+### Upload the python conversion script
+The output from the video analysis is in json. It contains all the results but it is not in a convenient form. The python script converts it from json. 
+
+Google provides a cloud based command line interface called Cloudshell. It in in Cloudshell that you will type in the commands to analyse the audio. The python script will be uploaded into Cloudshell so it can run in it later in the workshop. 
+
+1. Download the python script from [cloudstor](link)
+1. Open the Cloudshell terminal
+    1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
+    1. Check the correct project is selected
+    1. Click on the CloudShell icon [[image]]
+    1. A command line terminal should appear at the bottom third of the window [[image]]
+1. In the terminal upload the python script
+    1. Click the three vertical dots in the CloudShell menu bar [[image]]
+    1. Select `Upload file`
+    1. Use the file browser to select the python script
+    1. A progress dialogue will appear showing the upload progress
+
+### Run the video analysis 
+Once everything is set up the video analysis is a couple of simple commands. 
+
+N.b. To paste text into the Cloudshell you can use the Shift+Ctrl+v key combination.
+
+1. Get your cloud bucket name and replce `bucket-name` in the command below
+    1. `gcloud ml video detect-labels gs://bucket-name/video.mp4 > video.json`
+1. In the Cloudshell terminal paste the command and press enter
+1. It can take a little time, what for it to finish
+
+### Convert the json output
+The output from the video analysis is now stored in `interview.json`. You can have a look at it with the command `less video.json`. All the information is there, just not in a convenient form. 
+
+The python script you uploaded earlier will clean it up. 
+
+1. Paste the following command into Cloudshell and press enter
+    * `python3 pythonscript.py video.json > video.txt`
+
+The transcript of the interview is now in the file `video.txt`.
+
+### Download and review the transcript
+You can now download the transcript to your computer. 
+
+1. Paste the following command into Cloudshell and press enter
+    * `cloudshell dl interview.txt`
+1. Use the file explorer to save the file on your computer
+1. The analysis identifies objects in the whole video and shot by shot breakdown of images in each shot
+
+
