@@ -131,7 +131,7 @@ You can now download the transcript to your computer.
 
 1. Paste the following command into Cloudshell and press enter
     * `cloudshell dl interview.txt`
-1. Use the file explorer to save the file on your computer
+1. A progress dialogue will appear showing the download progress
 1. You can now read through the transcript like you would any other file.
 
 
@@ -177,9 +177,9 @@ Google provides a cloud based command line interface called Cloudshell. It in in
     1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
     1. Check the correct project is selected
     1. Click on the CloudShell icon [[https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%208%20files/wiki_images/start_cloudshell.png]]
-    1. A command line terminal should appear at the bottom third of the window [[image]]
+    1. A command line terminal should appear at the bottom third of the window [[https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%208%20files/wiki_images/cloudshell_terminal.png]]
 1. In the terminal upload the python script
-    1. Click the three vertical dots in the CloudShell menu bar [[image]]
+    1. Click the three vertical dots in the CloudShell menu bar [[https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%208%20files/wiki_images/cloudshell_upload_file.png]]
     1. Select `Upload file`
     1. Use the file browser to select the python script
     1. A progress dialogue will appear showing the upload progress
@@ -195,21 +195,58 @@ N.b. To paste text into the Cloudshell you can use the Shift+Ctrl+v key combinat
 1. It can take a little time, what for it to finish
 
 ### Convert the json output
-The output from the video analysis is now stored in `interview.json`. You can have a look at it with the command `less video.json`. All the information is there, just not in a convenient form. 
+The output from the video analysis is now stored in `video.json`. You can have a look at it with the command `less video.json`. All the information is there, just not in a convenient form. 
 
 The python script you uploaded earlier will clean it up. 
 
 1. Paste the following command into Cloudshell and press enter
-    * `python3 shot_by_shot.py video.json > video.txt`
+    * `python3 shot_by_shot.py video.json > video.csv`
 
-The transcript of the interview is now in the file `video.txt`.
+The information about which objects are in the video when is now in the file `video.csv`.
 
-### Download and review the transcript
+### Download the transcript
 You can now download the transcript to your computer. 
 
 1. Paste the following command into Cloudshell and press enter
-    * `cloudshell dl interview.txt`
-1. Use the file explorer to save the file on your computer
-1. The analysis identifies objects in the whole video and shot by shot breakdown of images in each shot
+    * `cloudshell dl video.csv`
+1. A progress dialogue will appear showing the download progress
+
+### Review the analysis
+The analysis identifies objects in the whole video and shot by shot breakdown of images in each shot. The csv file five columns:
+* Item category
+* Item
+* Start time 
+* End time
+* Confidence in % values
+
+#### Examples where analysis works well
+Two examples of when the the analysis works well are for computers and for signs. 
+1. Open `video.csv`
+1. Turn on autofiltering
+1. Check for all computer equipment
+    1. In the item column select the following filters
+        * computer
+        * computer hardware
+        * computer keyboard
+        * computer monitor
+        * computer terminal
+        * desktop computer
+        * laptop
+    1. You will see a list of start and end times in the video where these computer equipment is in shot
+1. Check for signs
+    1. In the item column select the following filters
+        * sign
+        * signage
+    1. You will see a list of start and end times in the video where these signs are in shot
+        * It picks up the two large signs
+        * But does not pick up the information sign at 151 seconds
+
+#### Examples where analysis doesn't work so well
+There are a small number of unusual tags like `dance` and `bus` which are not present in the video at all. 
+
+
+
+
+
 
 
