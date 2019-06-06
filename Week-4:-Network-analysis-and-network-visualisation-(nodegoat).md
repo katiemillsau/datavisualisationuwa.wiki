@@ -15,7 +15,7 @@ nodegoat is a web-based data management, network analysis & visualisation enviro
 
 # During the workshop
 
-We are going to visualise the voyages of two EIC ships, the Rose and the Admiral Gardner using their logs from Special Collections. 
+We are going to visualise the voyages of the EIC ship, the Admiral Gardner using her log from Special Collections. 
 
 1. Login to nodegoat.
 2. Create a project by selecting the Management tab and 'Add Project'.
