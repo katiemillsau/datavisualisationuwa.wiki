@@ -22,3 +22,4 @@ nodegoat is a web-based data management, network analysis & visualisation enviro
 6. Name your Type 'Ships' and then select the Objects tab. Add some Name fields. For the ships, I would suggest 'Name', 'Principal Managing Owner', 'Built by' and 'Launch date'. Set all of the object descriptions to String.
 7. Now, select the Subobject tab. Add three subobjects. Your subobjects should be 'Launch date', 'Port visited' and 'Last listed'. Mark 'Launch date' and 'Last listed' as 'Unique' and 'Date'. 'Port visited' should not be 'Unique', but select 'Date'.
 8. Connect this Type to the Project you created earlier by selecting the Management tab and editing your project. You should now see a 'Ships' Type. Check this Type. 
+9. Now, select the Data tab and then Ships > Add Ships.
