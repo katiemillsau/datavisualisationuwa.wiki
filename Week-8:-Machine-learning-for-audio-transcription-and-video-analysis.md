@@ -176,7 +176,7 @@ Google provides a cloud based command line interface called Cloudshell. It in in
 1. Open the Cloudshell terminal
     1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
     1. Check the correct project is selected
-    1. Click on the CloudShell icon [[image]]
+    1. Click on the CloudShell icon [[https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%208%20files/wiki_images/start_cloudshell.png]]
     1. A command line terminal should appear at the bottom third of the window [[image]]
 1. In the terminal upload the python script
     1. Click the three vertical dots in the CloudShell menu bar [[image]]
