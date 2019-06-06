@@ -17,6 +17,8 @@ nodegoat is a web-based data management, network analysis & visualisation enviro
 
 We are going to visualise the voyages of the EIC ship, the Admiral Gardner using her log from Special Collections. 
 
+https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/Swallow_1788.jpg
+
 1. Login to nodegoat.
 2. Create a project by selecting the Management tab and 'Add Project'.
 3. Give your project a name and select 'City' before selecting 'Save Project'.
