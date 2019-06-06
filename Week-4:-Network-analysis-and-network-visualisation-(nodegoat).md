@@ -14,6 +14,9 @@ nodegoat is a web-based data management, network analysis & visualisation enviro
 <img src="https://github.com/katiemillsau/datavisualisationuwa/blob/master/images/exclamationmark.png" width="18" height="18">     If you're planning to use nodegoat during the workshop, make sure you [Request an Account](https://nodegoat.net/requestaccount) at least 48 hours in advance.
 
 # During the workshop
+
+We are going to visualise the voyages of two EIC ships, the Rose and the Admiral Gardner using their logs from Special Collections. 
+
 1. Login to nodegoat.
 2. Create a project by selecting the Management tab and 'Add Project'.
 3. Give your project a name and select 'City' before selecting 'Save Project'.
