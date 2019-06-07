@@ -44,6 +44,8 @@ An audio file will be distributed in the workshop of a interview. If that is not
     1. [Run the speech to text conversion](#run-the-speech-to-text-conversion)
     1. [Convert the json output through the python script](#convert-the-json-output)
     1. [Download and review the transcript](#download-and-review-the-transcript)
+1. Extra transcription features
+    1. Give hints to the converter
 
 
 ### Create a google project
@@ -94,7 +96,7 @@ The output from the speech to text is in json. It contains all the results but i
 
 Google provides a cloud based command line interface called Cloudshell. It in in Cloudshell that you will type in the commands to analyse the audio. The python script will be uploaded into Cloudshell so it can run in it later in the workshop. 
 
-1. Download the python script from [cloudstor]()
+1. Download the python script from [cloudstor](https://cloudstor.aarnet.edu.au/plus/s/YcFnuenQrPxrMri)
 1. Open the Cloudshell terminal
     1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
     1. Check the correct project is selected
@@ -112,7 +114,7 @@ Once everything is set up the conversion of the audio to text is a couple of sim
 N.b. To paste text into the Cloudshell you can use the Shift+Ctrl+v key combination.
 
 1. Get your cloud bucket name and replce `bucket-name` in the command below
-    1. `gcloud ml speech recognize gs://bucket-name/audiofile.flac --language-code='en-AU' > interview.json`
+    1. `gcloud ml speech recognize-long-running gs://bucket-name/interview.flac --language-code='en-AU' > interview.json`
 1. In the Cloudshell terminal paste the command and press enter
 1. It can take a little time, what for it to finish
 
@@ -122,7 +124,7 @@ The output from the speech to text conversion is now stored in `interview.json`.
 The python script you uploaded earlier will clean it up. 
 
 1. Paste the following command into Cloudshell and press enter
-    * `python3 pythonscript.py interview.json > interview.txt`
+    * `python3 audio_transcript.py interview.json > interview.txt`
 
 The transcript of the interview is now in the file `interview.txt`.
 
@@ -133,6 +135,19 @@ You can now download the transcript to your computer.
     * `cloudshell dl interview.txt`
 1. A progress dialogue will appear showing the download progress
 1. You can now read through the transcript like you would any other file.
+
+### Give hints to the converter
+If there are specific acroynms or names that are used in the audio being transcribed, you can give hints to converter so it has a better chance to recognise them.  
+
+It is done with an addition to the comment `--hints=`
+
+1. Try the following to help the converter recognise the CARS acronym in the interview. 
+    * `gcloud ml speech recognize-long-running gs://bucket-name/interview.flac --language-code='en-AU' --hints=CARS > interview_with_cars.json`
+1. Convert to readable text
+    * `python3 audio_transcript.py interview_with_cars.json > interview_with_cars.txt`
+1. Download to your computer
+    * `cloudshell dl interview_with_cars.txt`
+1. Where the previous transcript didn't recognise CARS correctly it should be recognised better. 
 
 
 ## Video analysis
