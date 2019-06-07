@@ -45,8 +45,7 @@ An audio file will be distributed in the workshop of a interview. If that is not
     1. [Convert the json output through the python script](#convert-the-json-output)
     1. [Download and review the transcript](#download-and-review-the-transcript)
 1. Extra transcription features
-    1. Give hints to the converter
-
+    1. [Give hints to the converter](#give-hints-to-the-converter)
 
 ### Create a google project
 1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
@@ -161,8 +160,8 @@ We will use the same project and cloud bucket as used in the speech to text anal
 1. Run the analysis
     1. [Run the video analysis](#run-the-speech-to-text-conversion)
     1. [Convert the json output through the python script](#convert-the-json-output)
-    1. [Download and review the transcript](#download-and-review-the-transcript)
-
+    1. [Download the shot by shot analysis](#download-the-shot-by-shot-analysis)
+    1. [Review the analysis](#review-the-analysis)
 
 ### Enable the video intelligence API
 The Cloud Video Intelligence API is what will analyse the video. It is disabled by default, so it needs to be enabled.
@@ -219,8 +218,8 @@ The python script you uploaded earlier will clean it up.
 
 The information about which objects are in the video when is now in the file `video.csv`.
 
-### Download the transcript
-You can now download the transcript to your computer. 
+### Download the shot by shot analysis
+You can now download the shot by shot analysis to your computer. 
 
 1. Paste the following command into Cloudshell and press enter
     * `cloudshell dl video.csv`
