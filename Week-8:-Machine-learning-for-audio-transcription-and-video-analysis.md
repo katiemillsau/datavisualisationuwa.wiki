@@ -95,7 +95,7 @@ The output from the speech to text is in json. It contains all the results but i
 
 Google provides a cloud based command line interface called Cloudshell. It in in Cloudshell that you will type in the commands to analyse the audio. The python script will be uploaded into Cloudshell so it can run in it later in the workshop. 
 
-1. Download the [python script](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%208%20files/audio_transcript.py)
+1. Download the [audio_transcript.py python script](https://raw.githubusercontent.com/katiemillsau/datavisualisationuwa/master/Week%208%20files/audio_transcript.py) onto your computer
 1. Open the Cloudshell terminal
     1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
     1. Check the correct project is selected
@@ -186,7 +186,7 @@ The output from the video analysis is in json. It contains all the results but i
 
 Google provides a cloud based command line interface called Cloudshell. It in in Cloudshell that you will type in the commands to analyse the audio. The python script will be uploaded into Cloudshell so it can run in it later in the workshop. 
 
-1. Download the [shot_by_shot.py python script](https://cloudstor.aarnet.edu.au/plus/s/q1z3faHs8hjzme4) onto your computer
+1. Download the [shot_by_shot.py python script](https://raw.githubusercontent.com/katiemillsau/datavisualisationuwa/master/Week%208%20files/shot_by_shot.py) onto your computer
 1. Open the Cloudshell terminal
     1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
     1. Check the correct project is selected
