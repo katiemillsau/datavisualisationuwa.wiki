@@ -245,7 +245,6 @@ Two examples of when the the analysis works well are for computers and for signs
         * computer monitor
         * computer terminal
         * desktop computer
-        * laptop
     1. You will see a list of start and end times in the video where these computer equipment is in shot
 1. Check for signs
     1. In the item column select the following filters
