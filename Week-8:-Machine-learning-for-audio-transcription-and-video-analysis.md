@@ -161,7 +161,10 @@ We will use the same project and cloud bucket as used in the speech to text anal
     1. [Run the video analysis](#run-the-speech-to-text-conversion)
     1. [Convert the json output through the python script](#convert-the-json-output)
     1. [Download the shot by shot analysis](#download-the-shot-by-shot-analysis)
-    1. [Review the analysis](#review-the-analysis)
+1. Review the analysis
+    1. [Shots with computers](#shots-with-computers)
+    1. [Shots with signs](#shots-with-signs)
+    1. [Miscategorisation](#miscategorisation)
 
 ### Enable the video intelligence API
 The Cloud Video Intelligence API is what will analyse the video. It is disabled by default, so it needs to be enabled.
@@ -233,7 +236,7 @@ The analysis identifies objects in the whole video and shot by shot breakdown of
 * End time
 * Confidence in % values
 
-#### Examples where analysis works well
+### Shots with computers
 Two examples of when the the analysis works well are for computers and for signs. 
 1. Open `video.csv`
 1. Turn on autofiltering
@@ -246,15 +249,16 @@ Two examples of when the the analysis works well are for computers and for signs
         * computer terminal
         * desktop computer
     1. You will see a list of start and end times in the video where these computer equipment is in shot
-1. Check for signs
-    1. In the item column select the following filters
-        * sign
-        * signage
-    1. You will see a list of start and end times in the video where these signs are in shot
-        * It picks up the two large signs
-        * But does not pick up the information sign at 151 seconds
 
-#### Examples where analysis doesn't work so well
+### Shots with signs
+1. In the item column select the following filters
+    * sign
+    * signage
+1. You will see a list of start and end times in the video where these signs are in shot
+    * It picks up the two large signs
+    * But does not pick up the information sign at 151 seconds
+
+### Miscategorisation
 There are a small number of unusual tags like `dance` and `bus` which are not present in the video at all. 
 
 
