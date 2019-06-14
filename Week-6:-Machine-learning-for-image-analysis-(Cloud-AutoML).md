@@ -119,6 +119,7 @@ This step adds the machine learning account as a new member to project and gives
         1. Click `Select a role`
         1. In the left column select `Storage`
         1. In the right column select `Storage Admin`
+1. Click `Save` button
 
 ## Get training images set up on Google Cloud Platform
 The goal of this stage is to put all the images a csv file that lists the full path and label (classification) of the images into the Google Cloud bucket.
