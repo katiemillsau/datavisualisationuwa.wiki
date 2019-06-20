@@ -39,3 +39,4 @@ In this instance, all the text is in the one file, so the functionality is sligh
 6. Move to the bottom left window and click on the Phrases option. Adjust the Length toggle at the bottom of that window to display different length phrases.
 7. In the top left window where the word cloud is currently displaying, hover near the question mark in the top right of that box and click on the windows icon. Here you can change which tool is displaying in that window. Under Visualisation Tools, click on WordTree.
 8. By default, the most common term is used as the first word tree root. You can click on terms to expand or collapse further branches, when they are available. Double clicking on a term should trigger a phrase search in other Voyant windows (if applicable).
+9. Finally, click on Document Terms in the top right window. Here, you can see the most frequently used words in the corpus and how many times a term appears in total.
