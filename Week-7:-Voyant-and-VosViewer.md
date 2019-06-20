@@ -8,7 +8,7 @@ It can be used to compare, contrast and analyse texts or textual documents.
 
 # During the workshop
 
-**COMPARING AND CONTRASTING TEXTS - EXAMPLE**
+**VOYANT TOOLS: COMPARING AND CONTRASTING TEXTS - EXAMPLE**
 1. Go to [Voyant Tools](https://voyant-tools.org/)
 2. Click on Open
 3. Select either Corpus from the drop-down menu and click on Open.
@@ -22,7 +22,7 @@ In this example, you have uploaded a number of different full-text files of eith
 * Notice that the word love is now highlighted for every instance in the Reader box and that the graph at the bottom changes to show where the word appears in the full corpus. 
 * Notice also that the Contexts box (bottom right) reconfigures to be focused on the word love. You can sort the right or left terms alphabetically to see how the word love appears in context.
 
-**ANALYSING A GOLD SET**
+**VOYANT TOOLS: ANALYSING A GOLD SET**
 
 In this example you will be using Voyant Tools to analyse a gold set of documents that a researcher had identified as part of their systematic review preparation. 
 1. Hover your cursor near the question mark on the right hand side of the blue menu at the top of the screen. Click on the house icon that appears and then select Yes to start a new corpus.
@@ -40,3 +40,5 @@ In this instance, all the text is in the one file, so the functionality is sligh
 7. In the top left window where the word cloud is currently displaying, hover near the question mark in the top right of that box and click on the windows icon. Here you can change which tool is displaying in that window. Under Visualisation Tools, click on WordTree.
 8. By default, the most common term is used as the first word tree root. You can click on terms to expand or collapse further branches, when they are available. Double clicking on a term should trigger a phrase search in other Voyant windows (if applicable).
 9. Finally, click on Document Terms in the top right window. Here, you can see the most frequently used words in the corpus and how many times a term appears in total.
+
+**VOSVIEWER**
