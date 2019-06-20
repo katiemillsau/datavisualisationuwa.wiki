@@ -6,6 +6,10 @@ Voyant Tools is a web-based text reading and analysis environment. It is designe
 
 It can be used to compare, contrast and analyse texts or textual documents.
 
+### VosViewer
+
+You will need to download VosViewer onto your computer before the session from [https://www.vosviewer.com/download](https://www.vosviewer.com/download). Note that for the most recent version, you need Java version 8 or higher installed - for UWA computers, this does require admin passwords to be entered by IT and you may need to use the Firefox browser.
+
 # During the workshop
 
 **VOYANT TOOLS: COMPARING AND CONTRASTING TEXTS - EXAMPLE**
