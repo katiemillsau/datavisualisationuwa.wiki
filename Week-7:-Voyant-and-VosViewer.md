@@ -22,7 +22,8 @@ In this example, you have uploaded a number of different full-text files of eith
 * Notice that the word love is now highlighted for every instance in the Reader box and that the graph at the bottom changes to show where the word appears in the full corpus. 
 * Notice also that the Contexts box (bottom right) reconfigures to be focused on the word love. You can sort the right or left terms alphabetically to see how the word love appears in context.
 
-ANALYSING GOLD SET
+**ANALYSING A GOLD SET**
+
 In this example you will be using Voyant Tools to analyse a gold set of documents that a researcher had identified as part of their systematic review preparation. 
 1. Hover your cursor near the question mark on the right hand side of the blue menu at the top of the screen. Click on the house icon that appears and then select Yes to start a new corpus.
 2. Download the [Voyant Tools test file](https://github.com/katiemillsau/datavisualisationuwa/tree/master/Week%207%20files) 
