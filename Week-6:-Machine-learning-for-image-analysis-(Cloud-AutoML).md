@@ -71,21 +71,23 @@ The Google Cloud Platform has many, many services and components. The first step
 1. Enter project name
 1. Press `CREATE`
 1. The project id is given in the top left box with heading `Project info`. Make a copy of it, it will be used in he next step.
+[[https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/wiki_images/project_id.png]]
 
 ### Set up the cloud storage
-Google stores the cloud data in Cloud Storage Buckets. Each bucket is its own file system. The following will create a bucket with the name `project id-vcm`
+Google stores the cloud data in Cloud Storage Buckets. Each bucket is its own file system. The following will create a bucket to that will be accessed by the image processing system.
 
 1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
 1. In the search bar enter "Storage"
 1. Select the `Storage` result
 1. Select `CREATE BUCKET`
-1. Enter the name `project id-vcm`
-    1. Your bucket name is your project id with "-vcm" added to the end
+1. Enter the name
+    1. Your bucket name is the project id you made a copy of before with "-vcm" added to the end of it
+        * For example if you project id was `example-project-123456` the bucket name would be `example-project-123456-vcm`
     1. Enter your bucket name into the `Name` field 
 1. Select type `Regional`
 1. Select region `us-central1 (Iowa)`
 1. Press `Create` button
-1. Record the bucket name somewhere, it will be used later in the process.
+1. Record the bucket name, it will be used later on
 
 ### Enable the machine learning service
 The machine learning service is what will analyse all the images and produce a predictive model that classify images you submit to it. It is disabled by default, so it needs to be enabled.
@@ -136,7 +138,7 @@ Download the zip files listed here and extract them into their own directory on 
 1. Select the bucket you created earlier, it should take you do a view of the files in the bucket
 1. Create the `reid` folder
     1. Click `Create folder`
-    1. Enter 'reid' in the folder name dialogue
+    1. Enter 'reid' in the folder name dialogue (all lowercase letters)
     1. Click `CREATE`
 1. Repeat for the `winthrop` folder
 
@@ -146,7 +148,7 @@ Download the zip files listed here and extract them into their own directory on 
 1. Use the file browser to go where you extracted the reid library images and select all the images
 1. A progress dialogue will appear showing the upload progress
 
-Repeat for the `winthrop` directory
+Repeat for the `winthrop` directory, again all lowercase letters.
 
 ### Set up the csv file
 The machine learning service uses a csv file to link a specific image with the classification of the image, i.e. in this case where it is Reid Libary or Hackett hall.  
@@ -167,7 +169,7 @@ You can also find the bucket name by:
 1. Select the `Storage` result
 1. Click on the name of the bucket to take you to the files 
 1. Click `Upload files`
-1. In the file explore select `building.csv`
+1. In the file explore select `buildings.csv`
 1. The csv file should be uploaded
 
 ## Train and test the predictive model
@@ -177,10 +179,11 @@ You can also find the bucket name by:
 1. Specify the dataset's name - you can use any name you wish here
 1. Under `Import Images` 
     1. select the `Select a CSV file on Cloud Storage` option
-    1. Specify the location of the csv file `gs://<bucket name>/building.csv`
+    1. Specify the location of the csv file `gs://<bucket name>/buildings.csv`
 1. Click `CREATE DATASET`
 1. This will take a few minutes. You will get an email when the images are processed
 1. There will be a report of any errors and gallery of the processed images, e.g duplicates, images that can't be processed. 
+    * If you get an error where no images are processed, it is typically because their is an error either specifying the csv file or the file paths in the csv file are not the same as the actual file locations.
 
 #### Train the model
 1. Click on the Train tab
