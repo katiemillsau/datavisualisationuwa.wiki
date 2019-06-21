@@ -30,8 +30,8 @@ We will use approximately 100 images of Reid Library and Winthrop Hall to train 
 Behind the scenes Google will start with its standard image recognition system and use the images you provide to refine their model so it can recognise the specific buildings. The refined model is specific to your project and isn't included into the general Google model.
 
 To see the labels the standard image recognition system would give an image 
-1. Download an image of the Winthrop Hall from [here](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/test%20(3).JPG)
-1. Go to [Google Vision API](https://cloud.google.com/vision/)
+1. Download an image of the Winthrop Hall from [here](https://cloudstor.aarnet.edu.au/plus/s/bZirODXp704Ozi1/download)
+1. Go to the [Google Vision API](https://cloud.google.com/vision/) page
 1. Scroll down the page to `Try the API`
 1. Click on the box that says `Drag image file here or Browse from your computer`
 1. Upload the image of Winthrop Hall
@@ -126,8 +126,8 @@ The goal of this stage is to put all the images a csv file that lists the full p
 
 ### Get the training images
 Download the zip files listed here and extract them into their own directory on your computer. 
-* [Reid Library Images](https://cloudstor.aarnet.edu.au/plus/s/bNNZj2cg9pyNpm9)
-* [Winthrop Hall images](https://cloudstor.aarnet.edu.au/plus/s/bUNwe0qyzWUYMv4)
+* [Reid Library Images](https://cloudstor.aarnet.edu.au/plus/s/bNNZj2cg9pyNpm9/download)
+* [Winthrop Hall images](https://cloudstor.aarnet.edu.au/plus/s/bUNwe0qyzWUYMv4/download)
 
 ### Create the folders on Google cloud bucket
 1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
@@ -193,7 +193,7 @@ You can also find the bucket name by:
 1. You will get an email to the google account when the image importing is complete.
 
 ### See how well it works!
-There some test images of Reid Libary and Winthrop Hall ([1](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/test%20(1).JPG), [2](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/test%20(2).JPG), [3](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/test%20(3).JPG), [4](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/test%20(4).JPG)) on githup. Using these or any other images you have you can test to see if it correctly classifies the buildings.
+There some test images of Reid Libary and Winthrop Hall ([1](https://cloudstor.aarnet.edu.au/plus/s/sjwpG80XJ7gcwr4/download), [2](https://cloudstor.aarnet.edu.au/plus/s/9YYar6nzywEW5hR/download), [3](https://cloudstor.aarnet.edu.au/plus/s/bZirODXp704Ozi1/download), [4](https://cloudstor.aarnet.edu.au/plus/s/lAREqMHXLd37q5A/download)). Using these or any other images you have you can test to see if it correctly classifies the buildings.
 1. Click on the Predict tab
 1. Upload images under `Test your model on new images`
 1. The response will be probability the image is reid and probability the image is winthrop.
