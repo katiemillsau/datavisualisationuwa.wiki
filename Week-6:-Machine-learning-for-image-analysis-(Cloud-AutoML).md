@@ -153,7 +153,7 @@ The machine learning service uses a csv file to link a specific image with the c
 
 The csv has two columns. The first column is the full path to the image, it looks something like `gs:\...`. The second column is the label of the image. In this case it will either be `reid`, `winthrop`. The columns don't have headings.
 
-A [starting csv file](https://raw.githubusercontent.com/katiemillsau/datavisualisationuwa/master/Week%206%20files/buildings.csv) with a file names and labels is provided on github. You just need to replace the text `bucketname` with the real bucket name that you recorded earlier. 
+A [starting csv file](https://cloudstor.aarnet.edu.au/plus/s/ulEWDGAM6n5hPHP) with a file names and labels is provided on github. You just need to replace the text `bucketname` with the real bucket name that you recorded earlier. 
 
 You can also find the bucket name by: 
 1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
