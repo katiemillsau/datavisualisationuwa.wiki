@@ -70,7 +70,7 @@ The Google Cloud Platform has many, many services and components. The first step
 1. Select `NEW PROJECT`
 1. Enter project name
 1. Press `CREATE`
-1. The project id is given in the top left box with heading `Project info`. Make a copy of it, it will be used in he next step.
+1. The project id is given in the top left box with heading `Project info`. Make a copy of it, it will be used in the next step.
 [[https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%206%20files/wiki_images/project_id.png]]
 
 ### Set up the cloud storage
