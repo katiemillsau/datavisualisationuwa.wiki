@@ -46,3 +46,6 @@ In this instance, all the text is in the one file, so the functionality is sligh
 9. Finally, click on Document Terms in the top right window. Here, you can see the most frequently used words in the corpus and how many times a term appears in total.
 
 **VOSVIEWER**
+
+1. Download the example dataset 'VosViewer example file' from the [Week 7 Files](https://github.com/katiemillsau/datavisualisationuwa/tree/master/Week%207%20files) this is CSV file of a set of Scopus records of everything published with a UWA byline and Scopus subject category of Medicine, in 2019.
+2. 
