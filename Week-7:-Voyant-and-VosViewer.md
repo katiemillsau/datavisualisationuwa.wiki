@@ -45,7 +45,7 @@ In this instance, all the text is in the one file, so the functionality is sligh
 8. By default, the most common term is used as the first word tree root. You can click on terms to expand or collapse further branches, when they are available. Double clicking on a term should trigger a phrase search in other Voyant windows (if applicable).
 9. Finally, click on Document Terms in the top right window. Here, you can see the most frequently used words in the corpus and how many times a term appears in total.
 
-**VOSVIEWER**
+## **VOSVIEWER**
 
 1. Download the example dataset 'VosViewer example file' from the [Week 7 Files](https://github.com/katiemillsau/datavisualisationuwa/tree/master/Week%207%20files) this is CSV file of a set of Scopus records of everything published with a UWA byline and Scopus subject category of Medicine, in 2019.
 2. In VosViewer, click on Create... (left hand menu)
@@ -64,9 +64,32 @@ When you're done, click Finish.
 
 Colours assigned are based on cluster analysis - those that appear together most often will be clustered. Click on the items tab in the left hand menu to view the countries assigned to each cluster. Select the Cluster Colors drop-down menu on the right hand side and use the Edit colours menu to change the colour of a cluster. 
 
-10. Hover your cursor over one of the countries. You will be able to see which of the other linked countries (co-author affiliations on documents). At the bottom of the screen you will see which cluster that country is assigned to, the number of links, total link strength and number of documents. The wider the line linking two countries, the stronger the link.
+10. Hover your cursor over one of the countries. You will be able to see which of the other linked countries (co-author affiliations on documents). At the bottom of the screen you will see which cluster that country is assigned to, the number of links, total link strength and number of documents. The wider the line linking two countries, the stronger the link. (See glossary below).
 
-## GLOSSARY
+11. Click on the Density Visualization tab at the top of the screen. This view shows you a 'heat map' style display of the same network. 
+
+12. Fiddle with the settings on the right hand side to modify your network display.
+
+### ## VOSVIEWER GLOSSARY
 **LINKS:** a connection or relation between two items (items are in this instance, countries)
+
 **LINK STRENGTH:**  Each link has a strength, represented by a positive numerical value. The higher this value, the stronger the link. The strength of a link may for example indicate the number of publications two countries have co-authored (in the case of co-authorship links).
+
 **NETWORK:** Items and links together constitute a network.
+
+**WEIGHT:** A weight of an item should in some way indicate the importance of the item. In the visualization of a map, items with a higher weight are shown more prominently than items with a lower weight (in the example above, weight is set to be determined by the number of documents linked to that country). 
+
+If you have time: Download the second VosViewer file - [https://github.com/katiemillsau/datavisualisationuwa/tree/master/Week%207%20files](VosViewer PubMed results).
+This is a series of 211 results from PubMed based on a search of systematic reviews with the search term childhood asthma.
+
+1. Click again on Create and this time select Create a map based on text data. Select the PubMed tab and click on the ellipsis to add the downloaded file. Click Next. 
+2. Select Title and abstract fields and click Next.
+3. Select Full counting and click Next.
+4. Leave the minimum number of occurrences of a term as 10 and click Next.
+5. Click Next.
+6. Click on the term column to sort terms alphabetically and unselect 'systematic review' from the list. Click Finish.
+
+In this instance, VosViewer have clustered the results by co-occurrence of text terms in the title and abstract of the results from PubMed. You can clearly see three discrete clusters. See if you can determine general themes of the clusters.
+
+7. Click on the Overlay Visualisation menu at the top of the screen. In this view, colour coding is according to average year of publication of the documents that each term appears in. Note the terms that appear in earlier years, versus terms that are more popular in later years.
+7. Use the menu on the left to screenshot or save your network analysis. 
