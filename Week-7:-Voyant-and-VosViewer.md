@@ -48,4 +48,25 @@ In this instance, all the text is in the one file, so the functionality is sligh
 **VOSVIEWER**
 
 1. Download the example dataset 'VosViewer example file' from the [Week 7 Files](https://github.com/katiemillsau/datavisualisationuwa/tree/master/Week%207%20files) this is CSV file of a set of Scopus records of everything published with a UWA byline and Scopus subject category of Medicine, in 2019.
-2. 
+2. In VosViewer, click on Create... (left hand menu)
+3. Select 'Create a map based on bibliographic data'
+4. Select the Scopus tab and then click on the ellipsis button and navigate to the file you just downloaded in Step 1. Select it and click OK, and then Next.
+5. Under Unit of Analysis, select Countries. Leave the other settings as is. Click Next.
+6. Change the minimum number of documents of a country to 1. Then click Next.
+7. Click Next again.
+8. You will see a list of countries, based on the affiliation details in the Scopus records. You will also be able to see how many documents are affiliated with each country, how many citations in total for these documents and a total link strength (explained later). Some 'countries' are not quite right. Scroll to the bottom and unselect the 'countries' - Murdoch, Perth Children's Hospital, Stockholm, Perth, Victoria, Scripps Clinic and anything else you might note. 
+
+Also note that in some instances countries appear several times (e.g. United Kingdom (r.a.), United Kingdom (p.c.d.)... we can't merge them at this stage, but it is possible to create a thesaurus document that can be uploaded to rectify such issues. We won't do that today.
+
+When you're done, click Finish. 
+
+9. You'll see that VosViewer has created a network visualization, based on how each country is affiliated with the others in the results set. Use the + sign in the top right to zoom in on the main bulk of the network.
+
+Colours assigned are based on cluster analysis - those that appear together most often will be clustered. Click on the items tab in the left hand menu to view the countries assigned to each cluster. Select the Cluster Colors drop-down menu on the right hand side and use the Edit colours menu to change the colour of a cluster. 
+
+10. Hover your cursor over one of the countries. You will be able to see which of the other linked countries (co-author affiliations on documents). At the bottom of the screen you will see which cluster that country is assigned to, the number of links, total link strength and number of documents. The wider the line linking two countries, the stronger the link.
+
+## GLOSSARY
+**LINKS:** a connection or relation between two items (items are in this instance, countries)
+**LINK STRENGTH:**  Each link has a strength, represented by a positive numerical value. The higher this value, the stronger the link. The strength of a link may for example indicate the number of publications two countries have co-authored (in the case of co-authorship links).
+**NETWORK:** Items and links together constitute a network.
