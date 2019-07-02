@@ -60,31 +60,36 @@ This is a series of 211 results from PubMed based on a search of systematic revi
 
 In this instance, VosViewer has clustered the results by co-occurrence of text terms in the title and abstract of the results from PubMed. You can clearly see three discrete clusters. Colours assigned are based on cluster analysis - those that appear together most often will be clustered. Click on the **Items tab** in the left-hand menu to view the terms assigned to each cluster. Select the **Cluster Colors** drop-down menu on the right hand side and use the **Edit colours** menu to change the colour of a cluster. See if you can determine general themes of the clusters.
 
-10. Hover your cursor over one of the terms in the network visualisation. You will be able to see which of the other terms co-occur with that one. At the bottom of the screen you will see which cluster that term is assigned to, the number of links, total link strength and number of documents. The wider the line linking two terms, the stronger the link. (See glossary below).
+10. Hover your cursor over one of the terms in the network visualisation. You will be able to see which of the other terms co-occur with that one. Use the **+** sign in the top right of the visualisation to zoom in if your need to. At the bottom of the screen you will see which cluster that term is assigned to, the number of links, total link strength and number of occurrences of that term. The wider the line linking two terms, the stronger the link. If you hover your cursor over a connecting line you will see the link strength (See glossary below).
 
 11. Click on the **Overlay Visualisation** menu at the top of the screen. In this view, colour coding is according to average year of publication of the documents that each term appears in. Note the terms that appear in earlier years, versus terms that are more popular in later years.
 
-12. Use the menu on the left to **screenshot or save** your network analysis. 
+12. Use the **File tab** menu on the left to **screenshot or save** your network analysis. 
 
 **If you have time, VosViewer Activity 2**
 1. Download the example dataset 'VosViewer example file' from the [Week 7 Files](https://github.com/katiemillsau/datavisualisationuwa/tree/master/Week%207%20files) this is CSV file of a set of Scopus records of everything published with a UWA byline and Scopus subject category of Medicine, in 2019.
 2. In VosViewer, click on **Create...** (left hand menu)
-3. Select '**Create a map based on bibliographic data**'
-4. Select the **Scopus tab** and then click on the **ellipsis** button and navigate to the file you just downloaded in Step 1. Select it and click **OK**, and then **Next**.
-5. Under Unit of Analysis, select **Countries**. Leave the other settings as is. Click **Next**.
-6. Change the minimum number of documents of a country to **1**. Then click **Next**.
-7. Click **Next** again.
-8. You will see a list of countries, based on the affiliation details in the Scopus records. You will also be able to see how many documents are affiliated with each country, how many citations in total for these documents and a total link strength. Some 'countries' are not quite right. Scroll to the bottom and unselect the 'countries' - Murdoch, Perth Children's Hospital, Stockholm, Perth, Victoria, Scripps Clinic and anything else you might note. 
+3. Select '**Create a map based on bibliographic data**' and click **Next**.
+4. If you are prompted to select a data source, click on **Read data from bibliographic data files** and click **Next**. If not, skip to step 5.
+5. Select the **Scopus tab** and then click on the **ellipsis** button and navigate to the file you just downloaded in Step 1. Select it and click **OK**, and then **Next**.
+6. Under Unit of Analysis, select **Countries**. Leave the other settings as is. Click **Next**.
+7. Change the minimum number of documents of a country to **1**. Then click **Next**.
+8. Click **Next** again.
+9. You will see a list of countries, based on the affiliation details in the Scopus records. You will also be able to see how many documents are affiliated with each country, how many citations in total for these documents and a total link strength. Some 'countries' are not quite right. Scroll to the bottom and unselect the 'countries' - Murdoch, Perth Children's Hospital, Stockholm, Perth, Victoria, Scripps Clinic and anything else you might note. 
 
 Also note that in some instances countries appear several times (e.g. United Kingdom (r.a.), United Kingdom (p.c.d.)... we can't merge them at this stage, but it is possible to create a thesaurus document that can be uploaded to rectify such issues. We won't do that today.
 
 When you're done, click **Finish**. 
 
-9. You'll see that VosViewer has created a network visualization, based on how each country is affiliated with the others in the results set. Use the **+** sign in the top right to zoom in on the main bulk of the network.
+10. You'll see that VosViewer has created a network visualization (click on the Network Visualization tab if you aren't already in it), based on how each country is affiliated with the others in the results set. Use the **+** sign in the top right to zoom in on the main bulk of the network.
 
-10. Click on the **Density Visualization** tab at the top of the screen. This view shows you a 'heat map' style display of the same network. 
+11. Click on the Items tab (left hand menu) and use the search box to find Georgia. Double click on the Georgia entry in the items list to view where it sits in the visualisation. Hover over it in the visualisation to view its links.
 
-11. Fiddle with the settings on the right hand side to modify your network display.
+12. In the right hand menu, change the weights drop down box to Citations. Note how now when you hover over an item in the visualisation you can see number of citations associated with that country at the bottom of the screen.
+
+13. Click on the **Density Visualization** tab at the top of the screen. This view shows you a 'heat map' style display of the same network. 
+
+14. Fiddle with the settings on the right hand side to modify your network display.
 
 ### ## VOSVIEWER GLOSSARY
 **LINKS:** a connection or relation between two items (items are in this instance, key terms or countries)
