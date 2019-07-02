@@ -107,6 +107,7 @@ Google provides a cloud based command line interface called Cloudshell. It in in
     1. Select `Upload file`
     1. Use the file browser to select the python script
     1. A progress dialogue will appear showing the upload progress
+    1. Once it shows the transfer is finished go to the next step
 
 ### Run the speech to text conversion
 Once everything is set up the conversion of the audio to text is a couple of simple commands. 
@@ -201,6 +202,7 @@ Google provides a cloud based command line interface called Cloudshell. It in in
     1. Select `Upload file`
     1. Use the file browser to select the python script
     1. A progress dialogue will appear showing the upload progress
+    1. Once it shows the transfer is finished go to the next step
 
 ### Run the video analysis 
 Once everything is set up the video analysis is a couple of simple commands. 
