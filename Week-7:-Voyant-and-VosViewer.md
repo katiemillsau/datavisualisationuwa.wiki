@@ -58,7 +58,7 @@ This is a series of 211 results from PubMed based on a search of systematic revi
 8. Click **Next**.
 9. Click on the term column to sort terms alphabetically and **unselect 'systematic review'** from the list. Click **Finish**.
 
-In this instance, VosViewer has clustered the results by co-occurrence of text terms in the title and abstract of the results from PubMed. You can clearly see three discrete clusters. Colours assigned are based on cluster analysis - those that appear together most often will be clustered. Click on the **items tab** in the left-hand menu to view the terms assigned to each cluster. Select the **Cluster Colors** drop-down menu on the right hand side and use the **Edit colours** menu to change the colour of a cluster. See if you can determine general themes of the clusters.
+In this instance, VosViewer has clustered the results by co-occurrence of text terms in the title and abstract of the results from PubMed. You can clearly see three discrete clusters. Colours assigned are based on cluster analysis - those that appear together most often will be clustered. Click on the **Items tab** in the left-hand menu to view the terms assigned to each cluster. Select the **Cluster Colors** drop-down menu on the right hand side and use the **Edit colours** menu to change the colour of a cluster. See if you can determine general themes of the clusters.
 
 10. Hover your cursor over one of the terms in the network visualisation. You will be able to see which of the other terms co-occur with that one. At the bottom of the screen you will see which cluster that term is assigned to, the number of links, total link strength and number of documents. The wider the line linking two terms, the stronger the link. (See glossary below).
 
