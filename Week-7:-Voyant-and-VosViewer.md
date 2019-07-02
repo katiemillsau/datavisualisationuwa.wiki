@@ -47,7 +47,7 @@ In this instance, all the text is in the one file, so the functionality is sligh
 
 ## VOSVIEWER
 
-1. Download the file titled - [VosViewer PubMed results](https://github.com/katiemillsau/datavisualisationuwa/tree/master/Week%207%20files).
+1. Download the file at [https://cloudstor.aarnet.edu.au/plus/s/CCJmoMyJQm5NODf](https://cloudstor.aarnet.edu.au/plus/s/CCJmoMyJQm5NODf)
 This is a series of 211 results from PubMed based on a search of systematic reviews with the search terms childhood asthma.
 2. Click on Create and select **Create a map based on text data**, then click **Next**. 
 3. If you are asked to choose a data source. click on **Read data from bibliographic database files** and then click **Next**. If not, skip to step 4.
