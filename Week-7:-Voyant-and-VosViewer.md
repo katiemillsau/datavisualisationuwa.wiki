@@ -45,30 +45,44 @@ In this instance, all the text is in the one file, so the functionality is sligh
 8. By default, the most common term is used as the first word tree root. You can click on terms to expand or collapse further branches, when they are available. Double clicking on a term should trigger a phrase search in other Voyant windows (if applicable).
 9. Finally, click on Document Terms in the top right window. Here, you can see the most frequently used words in the corpus and how many times a term appears in total.
 
-## **VOSVIEWER**
+## VOSVIEWER
 
+1. Download the file titled - [https://github.com/katiemillsau/datavisualisationuwa/tree/master/Week%207%20files](VosViewer PubMed results).
+This is a series of 211 results from PubMed based on a search of systematic reviews with the search terms childhood asthma.
+2. Click on Create and select **Create a map based on text data**. Select the **PubMed tab** and click on the **ellipsis** to add the downloaded file. Click **Next**. 
+2. Select **Title and abstract fields** and click **Next**.
+3. Select **Full counting** and click **Next**.
+4. Leave the minimum number of occurrences of a term as **10** and click **Next**.
+5. Click **Next**.
+6. Click on the term column to sort terms alphabetically and **unselect 'systematic review'** from the list. Click **Finish**.
+
+In this instance, VosViewer has clustered the results by co-occurrence of text terms in the title and abstract of the results from PubMed. You can clearly see three discrete clusters. Colours assigned are based on cluster analysis - those that appear together most often will be clustered. Click on the items tab in the left-hand menu to view the terms assigned to each cluster. Select the Cluster Colors drop-down menu on the right hand side and use the Edit colours menu to change the colour of a cluster. See if you can determine general themes of the clusters.
+
+7. Hover your cursor over one of the terms in the network visualisation. You will be able to see which of the other terms co-occur with that one. At the bottom of the screen you will see which cluster that term is assigned to, the number of links, total link strength and number of documents. The wider the line linking two terms, the stronger the link. (See glossary below).
+
+8. Click on the Overlay Visualisation menu at the top of the screen. In this view, colour coding is according to average year of publication of the documents that each term appears in. Note the terms that appear in earlier years, versus terms that are more popular in later years.
+
+9. Use the menu on the left to screenshot or save your network analysis. 
+
+**If you have time, VosViewer Activity 2**
 1. Download the example dataset 'VosViewer example file' from the [Week 7 Files](https://github.com/katiemillsau/datavisualisationuwa/tree/master/Week%207%20files) this is CSV file of a set of Scopus records of everything published with a UWA byline and Scopus subject category of Medicine, in 2019.
-2. In VosViewer, click on Create... (left hand menu)
-3. Select 'Create a map based on bibliographic data'
-4. Select the Scopus tab and then click on the ellipsis button and navigate to the file you just downloaded in Step 1. Select it and click OK, and then Next.
-5. Under Unit of Analysis, select Countries. Leave the other settings as is. Click Next.
-6. Change the minimum number of documents of a country to 1. Then click Next.
-7. Click Next again.
-8. You will see a list of countries, based on the affiliation details in the Scopus records. You will also be able to see how many documents are affiliated with each country, how many citations in total for these documents and a total link strength (explained later). Some 'countries' are not quite right. Scroll to the bottom and unselect the 'countries' - Murdoch, Perth Children's Hospital, Stockholm, Perth, Victoria, Scripps Clinic and anything else you might note. 
+2. In VosViewer, click on **Create...** (left hand menu)
+3. Select '**Create a map based on bibliographic data**'
+4. Select the **Scopus tab** and then click on the **ellipsis** button and navigate to the file you just downloaded in Step 1. Select it and click **OK**, and then **Next**.
+5. Under Unit of Analysis, select **Countries**. Leave the other settings as is. Click **Next**.
+6. Change the minimum number of documents of a country to **1**. Then click **Next**.
+7. Click **Next** again.
+8. You will see a list of countries, based on the affiliation details in the Scopus records. You will also be able to see how many documents are affiliated with each country, how many citations in total for these documents and a total link strength. Some 'countries' are not quite right. Scroll to the bottom and unselect the 'countries' - Murdoch, Perth Children's Hospital, Stockholm, Perth, Victoria, Scripps Clinic and anything else you might note. 
 
 Also note that in some instances countries appear several times (e.g. United Kingdom (r.a.), United Kingdom (p.c.d.)... we can't merge them at this stage, but it is possible to create a thesaurus document that can be uploaded to rectify such issues. We won't do that today.
 
-When you're done, click Finish. 
+When you're done, click **Finish**. 
 
-9. You'll see that VosViewer has created a network visualization, based on how each country is affiliated with the others in the results set. Use the + sign in the top right to zoom in on the main bulk of the network.
+9. You'll see that VosViewer has created a network visualization, based on how each country is affiliated with the others in the results set. Use the **+** sign in the top right to zoom in on the main bulk of the network.
 
-Colours assigned are based on cluster analysis - those that appear together most often will be clustered. Click on the items tab in the left hand menu to view the countries assigned to each cluster. Select the Cluster Colors drop-down menu on the right hand side and use the Edit colours menu to change the colour of a cluster. 
+10. Click on the **Density Visualization** tab at the top of the screen. This view shows you a 'heat map' style display of the same network. 
 
-10. Hover your cursor over one of the countries. You will be able to see which of the other linked countries (co-author affiliations on documents). At the bottom of the screen you will see which cluster that country is assigned to, the number of links, total link strength and number of documents. The wider the line linking two countries, the stronger the link. (See glossary below).
-
-11. Click on the Density Visualization tab at the top of the screen. This view shows you a 'heat map' style display of the same network. 
-
-12. Fiddle with the settings on the right hand side to modify your network display.
+11. Fiddle with the settings on the right hand side to modify your network display.
 
 ### ## VOSVIEWER GLOSSARY
 **LINKS:** a connection or relation between two items (items are in this instance, countries)
@@ -78,18 +92,3 @@ Colours assigned are based on cluster analysis - those that appear together most
 **NETWORK:** Items and links together constitute a network.
 
 **WEIGHT:** A weight of an item should in some way indicate the importance of the item. In the visualization of a map, items with a higher weight are shown more prominently than items with a lower weight (in the example above, weight is set to be determined by the number of documents linked to that country). 
-
-If you have time: Download the second VosViewer file - [https://github.com/katiemillsau/datavisualisationuwa/tree/master/Week%207%20files](VosViewer PubMed results).
-This is a series of 211 results from PubMed based on a search of systematic reviews with the search term childhood asthma.
-
-1. Click again on Create and this time select Create a map based on text data. Select the PubMed tab and click on the ellipsis to add the downloaded file. Click Next. 
-2. Select Title and abstract fields and click Next.
-3. Select Full counting and click Next.
-4. Leave the minimum number of occurrences of a term as 10 and click Next.
-5. Click Next.
-6. Click on the term column to sort terms alphabetically and unselect 'systematic review' from the list. Click Finish.
-
-In this instance, VosViewer have clustered the results by co-occurrence of text terms in the title and abstract of the results from PubMed. You can clearly see three discrete clusters. See if you can determine general themes of the clusters.
-
-7. Click on the Overlay Visualisation menu at the top of the screen. In this view, colour coding is according to average year of publication of the documents that each term appears in. Note the terms that appear in earlier years, versus terms that are more popular in later years.
-7. Use the menu on the left to screenshot or save your network analysis. 
