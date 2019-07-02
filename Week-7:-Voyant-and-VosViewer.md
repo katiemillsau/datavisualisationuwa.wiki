@@ -47,7 +47,7 @@ In this instance, all the text is in the one file, so the functionality is sligh
 
 ## VOSVIEWER
 
-1. Download the file titled - [https://github.com/katiemillsau/datavisualisationuwa/tree/master/Week%207%20files](VosViewer PubMed results).
+1. Download the file titled - [VosViewer PubMed results](https://github.com/katiemillsau/datavisualisationuwa/tree/master/Week%207%20files).
 This is a series of 211 results from PubMed based on a search of systematic reviews with the search terms childhood asthma.
 2. Click on Create and select **Create a map based on text data**. Select the **PubMed tab** and click on the **ellipsis** to add the downloaded file. Click **Next**. 
 2. Select **Title and abstract fields** and click **Next**.
