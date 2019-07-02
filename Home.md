@@ -12,6 +12,6 @@ Welcome to the datavisualisationuwa wiki!
 
 [Week 6: Machine learning for image analysis (Cloud AutoML)](https://github.com/katiemillsau/datavisualisationuwa/wiki/Week-6:-Machine-learning-for-image-analysis-(Cloud-AutoML))
 
-Week 7: Voyant and VosViewer
+[Week 7: Voyant and VosViewer](https://github.com/katiemillsau/datavisualisationuwa/wiki/Week-7%3A-Voyant-and-VosViewer/)
 
 [Week 8: Week 8: Google audio transcription and video analysis APIs](https://github.com/katiemillsau/datavisualisationuwa/wiki/Week-8:-Google-audio-transcription-and-video-analysis-APIs)
