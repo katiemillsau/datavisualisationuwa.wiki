@@ -49,20 +49,21 @@ In this instance, all the text is in the one file, so the functionality is sligh
 
 1. Download the file titled - [VosViewer PubMed results](https://github.com/katiemillsau/datavisualisationuwa/tree/master/Week%207%20files).
 This is a series of 211 results from PubMed based on a search of systematic reviews with the search terms childhood asthma.
-2. Click on Create and select **Create a map based on text data**. Select the **PubMed tab** and click on the **ellipsis** to add the downloaded file. Click **Next**. 
-2. Select **Title and abstract fields** and click **Next**.
-3. Select **Full counting** and click **Next**.
-4. Leave the minimum number of occurrences of a term as **10** and click **Next**.
-5. Click **Next**.
-6. Click on the term column to sort terms alphabetically and **unselect 'systematic review'** from the list. Click **Finish**.
+2. Click on Create and select **Create a map based on text data**, then click **Next**. 
+3. Select the **PubMed tab** and click on the **ellipsis** to add the downloaded file. Click **Next**. 
+4. Select **Title and abstract fields** and click **Next**.
+5. Select **Full counting** and click **Next**.
+6. Leave the minimum number of occurrences of a term as **10** and click **Next**.
+7. Click **Next**.
+8. Click on the term column to sort terms alphabetically and **unselect 'systematic review'** from the list. Click **Finish**.
 
 In this instance, VosViewer has clustered the results by co-occurrence of text terms in the title and abstract of the results from PubMed. You can clearly see three discrete clusters. Colours assigned are based on cluster analysis - those that appear together most often will be clustered. Click on the **items tab** in the left-hand menu to view the terms assigned to each cluster. Select the **Cluster Colors** drop-down menu on the right hand side and use the **Edit colours** menu to change the colour of a cluster. See if you can determine general themes of the clusters.
 
-7. Hover your cursor over one of the terms in the network visualisation. You will be able to see which of the other terms co-occur with that one. At the bottom of the screen you will see which cluster that term is assigned to, the number of links, total link strength and number of documents. The wider the line linking two terms, the stronger the link. (See glossary below).
+9. Hover your cursor over one of the terms in the network visualisation. You will be able to see which of the other terms co-occur with that one. At the bottom of the screen you will see which cluster that term is assigned to, the number of links, total link strength and number of documents. The wider the line linking two terms, the stronger the link. (See glossary below).
 
-8. Click on the **Overlay Visualisation** menu at the top of the screen. In this view, colour coding is according to average year of publication of the documents that each term appears in. Note the terms that appear in earlier years, versus terms that are more popular in later years.
+10. Click on the **Overlay Visualisation** menu at the top of the screen. In this view, colour coding is according to average year of publication of the documents that each term appears in. Note the terms that appear in earlier years, versus terms that are more popular in later years.
 
-9. Use the menu on the left to **screenshot or save** your network analysis. 
+11. Use the menu on the left to **screenshot or save** your network analysis. 
 
 **If you have time, VosViewer Activity 2**
 1. Download the example dataset 'VosViewer example file' from the [Week 7 Files](https://github.com/katiemillsau/datavisualisationuwa/tree/master/Week%207%20files) this is CSV file of a set of Scopus records of everything published with a UWA byline and Scopus subject category of Medicine, in 2019.
@@ -85,9 +86,9 @@ When you're done, click **Finish**.
 11. Fiddle with the settings on the right hand side to modify your network display.
 
 ### ## VOSVIEWER GLOSSARY
-**LINKS:** a connection or relation between two items (items are in this instance, countries)
+**LINKS:** a connection or relation between two items (items are in this instance, key terms or countries)
 
-**LINK STRENGTH:**  Each link has a strength, represented by a positive numerical value. The higher this value, the stronger the link. The strength of a link may for example indicate the number of publications two countries have co-authored (in the case of co-authorship links).
+**LINK STRENGTH:**  Each link has a strength, represented by a positive numerical value. The higher this value, the stronger the link. The strength of a link may, for example, indicate the number of publications two countries have co-authored (in the case of co-authorship links).
 
 **NETWORK:** Items and links together constitute a network.
 
