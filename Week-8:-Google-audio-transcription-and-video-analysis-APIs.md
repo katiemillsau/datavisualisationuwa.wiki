@@ -27,7 +27,7 @@ We will work through two useful tools provided by Google. The first is a speech 
 Both of these tools are provided as an API. In this tutorial we will use a command line interface, this has the advantage of being very flexible and requiring very little preparation. The API can be used in other ways but that is outside the scope of this tutorial.
 
 * [Speech to text](#speech-to-text)
-* [Video processing](#video-processing)
+* [Video analysis (optional)](#video-analysis-optional)
 
 ## Speech to text
 
@@ -61,17 +61,22 @@ An audio file will be distributed in the workshop of a interview. If that is not
 Google stores the cloud data in Cloud Storage Buckets. Each bucket is its own file system. The following will create a bucket with the name `project-id`
 
 1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
-1. Check the correct project is selected
 1. In the search bar enter "Storage"
 1. Select the `Storage` result
 1. Select `CREATE BUCKET`
-1. Enter the name `project id`
-    1. Your bucket name is your project id
-    1. Enter your bucket name into the `Name` field 
-1. Select type `Regional`
-1. Select region `us-central1 (Iowa)`
-1. Press `Create` button
-1. Record the bucket name somewhere, it will be used later in the process.
+1. `Name your bucket` section
+    1. The bucket name should be the project id you made a copy of before with "-vcm" added to the end of it
+        * For example if your project id was `example-project-123456` the bucket name would be `example-project-123456-vcm`
+    1. Enter your bucket name into the field 
+    1. Record/write down the bucket name, it will be used later on
+    1. Press `CONTINUE` 
+1. `Choose a default storage class` section
+    1. Select type `Regional`
+    1. Select region `us-east1 (South Carolina)`
+    1. Press `CONTINUE` 
+1. `Choose how to control access to objects` section
+    1. Select `Set object-level and bucket-level permissions`
+1. Press `Create` button at the bottom of the page
 
 ### Enable the speech to text API
 The Speech-to-Text API is what will analyse the audio can convert it to text. It is disabled by default, so it needs to be enabled.
@@ -81,7 +86,9 @@ The Speech-to-Text API is what will analyse the audio can convert it to text. It
 1. Select the `Cloud Speech-to-Text API` result
 1. Select Enable
 
-### Upload the audio file
+### Upload the audio file to cloud storage
+1. Download the audio file from [cloudstor](https://cloudstor.aarnet.edu.au/plus/s/xOxMnFcg1BkbR7s)
+    1. The link is password protected - ask your demonstrator for the password
 1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
 1. In the search bar enter "Storage"
 1. Select the `Storage` result
@@ -122,6 +129,8 @@ N.b. To paste text into the Cloudshell you can use the Shift+Ctrl+v key combinat
 ### Convert the json output
 The output from the speech to text conversion is now stored in `interview.json`. You can have a look at it with the command `less interview.json`. All the information is there, just not in a convenient form. 
 
+N.b Press `q` to exit less when you are finished looking at the contents of `interview.json`
+
 The python script you uploaded earlier will clean it up. 
 
 1. Paste the following command into Cloudshell and press enter
@@ -151,7 +160,7 @@ It is done with an addition to the comment `--hints=`
 1. Where the previous transcript didn't recognise CARS correctly it should be recognised better. 
 
 
-## Video analysis
+## Video analysis (optional)
 We will use the same project and cloud bucket as used in the speech to text analysis, this makes preparation simpler.
 
 1. Prepare
