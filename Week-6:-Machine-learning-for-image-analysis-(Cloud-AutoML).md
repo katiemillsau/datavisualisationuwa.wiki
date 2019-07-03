@@ -86,7 +86,7 @@ Google stores the cloud data in Cloud Storage Buckets. Each bucket is its own fi
     1. Enter your bucket name into the field 
     1. Record/write down the bucket name, it will be used later on
     1. Press `CONTINUE` 
-1 `Choose a default storage class` section
+1. `Choose a default storage class` section
     1. Select type `Regional`
     1. Select region `us-east1 (South Carolina)`
     1. Press `CONTINUE` 
