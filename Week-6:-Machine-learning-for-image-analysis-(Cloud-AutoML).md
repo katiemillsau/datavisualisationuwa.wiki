@@ -80,14 +80,19 @@ Google stores the cloud data in Cloud Storage Buckets. Each bucket is its own fi
 1. In the search bar enter "Storage"
 1. Select the `Storage` result
 1. Select `CREATE BUCKET`
-1. Enter the name
+1. Name your bucket - section
     1. Your bucket name is the project id you made a copy of before with "-vcm" added to the end of it
         * For example if you project id was `example-project-123456` the bucket name would be `example-project-123456-vcm`
     1. Enter your bucket name into the `Name` field 
-1. Select type `Regional`
-1. Select region `us-central1 (Iowa)`
-1. Press `Create` button
-1. Record the bucket name, it will be used later on
+    1. Record/write down the bucket name, it will be used later on
+    1. Press `CONTINUE`
+1 Choose a default storage class section
+    1. Select type `Regional`
+    1. Select region `us-east1 (South Carolina)`
+    1. Press `CONTINUE`
+1. Choose how to control access to objects section
+    1. Select `Set object-level and bucket-level permissions`
+1. Press `Create` button at the bottom of the page
 
 ### Enable the machine learning service
 The machine learning service is what will analyse all the images and produce a predictive model that classify images you submit to it. It is disabled by default, so it needs to be enabled.
