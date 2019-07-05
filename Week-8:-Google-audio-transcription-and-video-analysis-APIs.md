@@ -87,7 +87,7 @@ The Speech-to-Text API is what will analyse the audio can convert it to text. It
 1. Select Enable
 
 ### Upload the audio file to cloud storage
-1. Get the interview audio from [cloudstor](https://cloudstor.aarnet.edu.au/plus/s/GZk0uCtt0dDI0Lf)
+1. Get the interview audio from [cloudstor](https://cloudstor.aarnet.edu.au/plus/s/6coWJp48JiwWZzq)
     1. The link is password protected - ask your demonstrator for the password
 1. Go to the [Google Cloud Platform dashboard](https://console.cloud.google.com/home/dashboard)
 1. In the search bar enter "Storage"
