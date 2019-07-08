@@ -28,13 +28,13 @@ We are going to visualise the voyages of the EIC ship, the Admiral Gardner using
 7. Now, select the Subobject tab. Add three subobjects. Your subobjects should be 'Launch date', 'Port visited' and 'Last listed'. Mark 'Launch date' and 'Last listed' as 'Unique' and 'Date'. 'Port visited' should not be 'Unique', but select 'Date'.
 8. Connect this Type to the Project you created earlier by selecting the Management tab and editing your project. You should now see a 'Ships' Type. Check this Type. 
 9. Now, select the Data tab and then Ships > Add Ships.
-10. Fill in the details for the first few ports visited by the Admiral Gardner from the [ship log](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%204%20files/Admiral%20Gardner%20and%20Rose%20port%20locations%20for%20nodegoat.xlsx).
+10. Fill in the details for the first few ports visited by the Admiral Gardner from the [ship log](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%204%20files/Admiral%20Gardner%20and%20Rose%20port%20locations.xlsx).
 11. When you've finished entering the details, select the Geographical Visualisation tab in the Data section. Animate the selection by pressing the play button.
 
 # Importing relational data
 
 1. Now we're going to import data from a spreadsheet and link it with the data model we've created.
-2. Using the ship log, create a .csv file with columns matching your data model. Ie, Name, Principal Managing Owner, Built by, Port visited, Start date.
+2. Using the [ship log](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%204%20files/Admiral%20Gardner%20and%20Rose%20port%20locations.xlsx), create a .csv file with columns matching your data model. Ie, Name, Principal Managing Owner, Built by, Port visited, Start date.
 3. Select the Model tab then Import.
 4. Select the CSV Files tab and Add CSV File. Add the .csv file you just created.
 5. Now, select the Import Templates tab and then Add Import Template.
