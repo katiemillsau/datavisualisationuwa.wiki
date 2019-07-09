@@ -37,12 +37,17 @@ We are going to visualise the voyages of the EIC ship, the Admiral Gardner using
 2. Using the [ship log](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%204%20files/Admiral%20Gardner%20and%20Rose%20port%20locations.xlsx), create a .csv file with columns matching your data model. Ie, Name, Principal Managing Owner, Built by, Port visited, Start date.
 
 
+| __Name__ | __Principal Managing Owner__ | __Built by__ | __Port visited__ | __Start Date__ |
+|-------------|------------|------------|------------|------------|
+| Admiral Gardner       | John Woolmore     | Hill     | 1275004     | 22-09-1797     
+| Admiral Gardner        | John Woolmore | Hill     | 1649150     | 27-06-1798     
+
 3. Select the Model tab then Import.
 4. Select the CSV Files tab and Add CSV File. Add the .csv file you just created.
 5. Now, select the Import Templates tab and then Add Import Template.
 6. Select your .csv file and make sure your Target is 'Ships'. Give it the name 'Admiral Gardner'. Select 'Update Existing Objects'.
-7. Set 'Identify Objects by means of' to 'Filter' and ensure there is a Filter column 'Name'.
-8. Now, connect your column Headings to your data model. Don't forget to add GeoNames ID as the reference for City Located.
+7. Set 'Identify Objects by means of' to 'Filter' and ensure there is a Filter column 'Name'. You can delete the second Name row. 
+8. Now, connect your column Headings (Principal Managing Owner, Built by, Port visited and Start Date) to your data model. Don't forget to add GeoNames ID as the reference for City Located.
 9. Save the Import Template.
 10. Back in the Model tab, you will see a Run button beside your .csv file. Go ahead and run it. 
 11. Go back to the Data tab and play the Geographical Visualisation for the Admiral Gardner again.
