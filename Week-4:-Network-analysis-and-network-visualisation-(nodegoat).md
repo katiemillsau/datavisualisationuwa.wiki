@@ -29,7 +29,7 @@ We are going to visualise the voyages of the EIC ship, the Admiral Gardner using
 8. Connect this Type to the Project you created earlier by selecting the Management tab and editing your project. You should now see a 'Ships' Type. Check this Type. 
 9. Now, select the Data tab and then Ships > Add Ships.
 10. Fill in the details for the launch date, first few ports visited and last listed locations and dates by the Admiral Gardner from the [ship log](https://github.com/katiemillsau/datavisualisationuwa/blob/master/Week%204%20files/Admiral%20Gardner%20and%20Rose%20port%20locations.xlsx).
-11. When you've finished entering the details, select the Geographical Visualisation tab in the Data section. Animate the selection by pressing the play button.
+11. When you've finished entering the details, select the Geographical Visualisation tab in the Data section > Ships. Animate the selection by pressing the play button.
 
 # Importing relational data
 
