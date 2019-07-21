@@ -19,4 +19,4 @@ You will need to go to the Tableau Public site and [Download the App](https://pu
 5. Start by dragging Dimensions and Measures onto the canvas. Try the 'Country' dimension in the Column and the 'Number of Records' measure in the Row. Try selecting different chart/visualisation types on the right to view this data differently. For example, select the symbol map or map visualisations.
 6. Find the 'Publication statuses and dates' dimension and right-click on it. Change Data Type to 'Date'. 
 7. Now drag that dimension into the Column. 
-8. Experiment with the colour. Can you change Closed to red and Open to green? 
+8. Now, create a pie chart showing the open access status of the publications. Experiment with the colour. Can you change Closed to red and Open to green? 
