@@ -13,5 +13,10 @@ You will need to go to the Tableau Public site and [Download the App](https://pu
 # During the workshop
 
 1. Download the sample dataset.
-2. Open Tableau Public and select the type of data to import by Connect to a file > Excel.
-2. Select Sheet 1.
+2. Open Tableau Public and select the type of data to import by Connect to a file > Microsoft Excel.
+3. Open the sample dataset and drag the 'Test dataset' sheet onto the window 'Drag sheets here'
+4. Do to Worksheet > Sheet 1.
+5. Start by dragging Dimensions and Measures onto the canvas. Try the 'Country' dimension in the Column and the 'Number of Records' measure in the Row. Try selecting different chart/visualisation types on the right to view this data differently. For example, select the symbol map or map visualisations.
+6. Find the 'Publication statuses and dates' dimension and right-click on it. Change Data Type to 'Date'. 
+7. Now drag that dimension into the Column. 
+8. Experiment with the colour. Can you change Closed to red and Open to green? 
