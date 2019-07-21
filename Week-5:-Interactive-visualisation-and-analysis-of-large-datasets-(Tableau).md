@@ -12,7 +12,9 @@ You will need to go to the Tableau Public site and [Download the App](https://pu
 
 # During the workshop
 
-1. Download the sample dataset.
+1. Go to [Tableau Public](https://public.tableau.com/en-us/s/)
+2. Click on Authors. View some of the profiles and Vizzes.
+3. We're going to create a dashboard showing different interactive visualisations from the Business Schools 2015-2019 publications. Download the sample dataset [here]().
 2. Open Tableau Public and select the type of data to import by Connect to a file > Microsoft Excel.
 3. Open the sample dataset and drag the 'Test dataset' sheet onto the window 'Drag sheets here'
 4. Do to Worksheet > Sheet 1.
