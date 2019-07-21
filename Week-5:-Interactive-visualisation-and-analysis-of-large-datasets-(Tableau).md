@@ -12,4 +12,6 @@ You will need to go to the Tableau Public site and [Download the App](https://pu
 
 # During the workshop
 
-Coming soon.
+1. Download the sample dataset.
+2. Open Tableau Public and select the type of data to import by Connect to a file > Excel.
+2. Select Sheet 1.
