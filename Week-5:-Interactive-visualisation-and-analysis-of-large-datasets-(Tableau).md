@@ -23,3 +23,6 @@ You will need to go to the Tableau Public site and [Download the App](https://pu
 9. Now, create a New Dashboard by clicking on the tab next to the Sheets at the bottom of the screen.
 10. Drag Sheet 1 onto the canvas and then drag Sheet 2 underneath it.
 11. Click the funnel symbol beside Sheet 1 to Use as Filter. Now click on a country symbol and you'll see the open access pie chart adjust to reflect those publications.
+12. Now, format your dashboard by adding a title, etc.
+13. Save to Tableau Public (you may need to create a Tableau Public profile if you haven't already).
+14. Your interactive dashboard should now be available online and you can now share with others or embed on a webpage.
