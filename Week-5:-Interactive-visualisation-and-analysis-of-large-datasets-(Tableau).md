@@ -19,4 +19,7 @@ You will need to go to the Tableau Public site and [Download the App](https://pu
 5. Start by dragging Dimensions and Measures onto the canvas. Try the 'Country' dimension in the Column and the 'Number of Records' measure in the Row. Try selecting different chart/visualisation types on the right to view this data differently. For example, select the symbol map or map visualisations.
 6. Find the 'Publication statuses and dates' dimension and right-click on it. Change Data Type to 'Date'. 
 7. Now drag that dimension into the Column. 
-8. Now, create a pie chart showing the open access status of the publications. Experiment with the colour. Can you change Closed to red and Open to green? 
+8. Create a new Sheet and create a pie chart showing the open access status of the publications. Experiment with the colour. Can you change Closed to red and Open to green? 
+9. Now, create a New Dashboard by clicking on the tab next to the Sheets at the bottom of the screen.
+10. Drag Sheet 1 onto the canvas and then drag Sheet 2 underneath it.
+11. Click the funnel symbol beside Sheet 1 to Use as Filter. Now click on a country symbol and you'll see the open access pie chart adjust to reflect those publications.
