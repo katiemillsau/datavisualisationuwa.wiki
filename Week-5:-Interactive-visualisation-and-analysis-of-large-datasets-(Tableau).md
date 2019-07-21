@@ -12,6 +12,9 @@ You will need to go to the Tableau Public site and [Download the App](https://pu
 
 # During the workshop
 
+
+## Training example 1
+
 1. Go to [Tableau Public](https://public.tableau.com/en-us/s/)
 2. Click on Authors. View some of the profiles and Vizzes.
 3. We're going to create a dashboard showing different interactive visualisations from the Business Schools 2015-2019 publications. Download the sample dataset [here]().
@@ -29,3 +32,8 @@ You will need to go to the Tableau Public site and [Download the App](https://pu
 15. Now, format your dashboard by adding a title, etc.
 16. Save to Tableau Public (you may need to create a Tableau Public profile if you haven't already).
 17. Your interactive dashboard should now be available online and you can now share with others or embed on a webpage.
+
+## Training example 2
+
+1. Open the Library statistics datasets.
+2. Try and create visualisations for entrances, OneSearch, etc and a dashboard for Library statistics.
