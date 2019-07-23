@@ -156,7 +156,7 @@ Download the zip files listed here and extract them into their own directory on 
 Repeat for the `winthrop` directory, again all lowercase letters.
 
 ### Set up the csv file
-The machine learning service uses a csv file to link a specific image with the classification of the image, i.e. in this case where it is Reid Libary or Hackett hall.  
+The machine learning service uses a csv file to link a specific image with the classification of the image, i.e. in this case where it is Reid Libary or Winthrop hall.  
 
 The csv has two columns. The first column is the full path to the image, it looks something like `gs:\...`. The second column is the label of the image. In this case it will either be `reid`, `winthrop`. The columns don't have headings.
 
